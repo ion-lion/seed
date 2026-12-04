@@ -1,0 +1,15 @@
+{
+  "basis": "visible regular iOS AX frame (logical points); not a hit-region probe",
+  "targets": {
+    "Close Identity and settings": {
+      "id": "identity-close",
+      "visibleAXRectPt": {
+        "x": 20,
+        "y": 82,
+        "width": 77.33333333333333,
+        "height": 36
+      },
+      "atLeast44By44": false
+    }
+  }
+}

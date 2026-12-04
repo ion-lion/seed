@@ -1,0 +1,25 @@
+{
+  "basis": "visible regular iOS AX frame (logical points); not a hit-region probe",
+  "targets": {
+    "Close Inbox": {
+      "id": "inbox-close",
+      "visibleAXRectPt": {
+        "x": 20,
+        "y": 82,
+        "width": 77.33333333333333,
+        "height": 36
+      },
+      "atLeast44By44": false
+    },
+    "Identity and settings": {
+      "id": "activity-open-me",
+      "visibleAXRectPt": {
+        "x": 48,
+        "y": 831,
+        "width": 306,
+        "height": 43
+      },
+      "atLeast44By44": false
+    }
+  }
+}

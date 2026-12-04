@@ -1,0 +1,25 @@
+{
+  "basis": "visible regular iOS AX frame (logical points); not a hit-region probe",
+  "targets": {
+    "Inbox": {
+      "id": "browser-inbox",
+      "visibleAXRectPt": {
+        "x": 16,
+        "y": 339.66666666666663,
+        "width": 370,
+        "height": 52
+      },
+      "atLeast44By44": true
+    },
+    "Identity · No identity selected": {
+      "id": "browser-identity",
+      "visibleAXRectPt": {
+        "x": 16,
+        "y": 443.6666666666667,
+        "width": 370,
+        "height": 52
+      },
+      "atLeast44By44": true
+    }
+  }
+}

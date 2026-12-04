@@ -1,0 +1,45 @@
+{
+  "basis": "visible regular iOS AX frame (logical points); not a hit-region probe",
+  "targets": {
+    "Address and controls": {
+      "id": "trail-address",
+      "visibleAXRectPt": {
+        "x": 220.66666666666666,
+        "y": 796,
+        "width": 49.99999999999997,
+        "height": 44
+      },
+      "atLeast44By44": true
+    },
+    "Back": {
+      "id": "trail-back",
+      "visibleAXRectPt": {
+        "x": 26.66666666666667,
+        "y": 796,
+        "width": 44,
+        "height": 44
+      },
+      "atLeast44By44": true
+    },
+    "Forward": {
+      "id": "trail-forward",
+      "visibleAXRectPt": {
+        "x": 123.66666666666669,
+        "y": 796,
+        "width": 44,
+        "height": 44
+      },
+      "atLeast44By44": true
+    },
+    "Tabs, 1 open": {
+      "id": "trail-tabs",
+      "visibleAXRectPt": {
+        "x": 323.6666666666667,
+        "y": 796,
+        "width": 51.666666666666686,
+        "height": 44
+      },
+      "atLeast44By44": true
+    }
+  }
+}
