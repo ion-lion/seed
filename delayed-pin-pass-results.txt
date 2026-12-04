@@ -1,0 +1,96 @@
+Curated native event/outcome excerpt, not a full log. Paths omitted. VoiceOver activation is NOT verified.
+
+Test Case '-[PinLifecycle testPinPopReopen]' started.
+    t =     2.91s         Wait for media.hyper.seed to idle
+    t =     5.43s     Wait for media.hyper.seed to idle
+    t =     5.81s     Wait for media.hyper.seed to idle
+2026-12-04 07:27:56.372691+0100 AgentDeviceRunnerUITests-Runner[4656:7601439] CASE_START success
+    t =     5.83s     Wait for media.hyper.seed to idle
+    t =     6.24s     Wait for media.hyper.seed to idle
+    t =     7.75s     Wait for media.hyper.seed to idle
+    t =     8.11s     Wait for media.hyper.seed to idle
+    t =     8.15s     Wait for media.hyper.seed to idle
+    t =     9.32s     Wait for media.hyper.seed to idle
+    t =     9.34s     Wait for media.hyper.seed to idle
+    t =     9.75s     Wait for media.hyper.seed to idle
+    t =    11.31s     Wait for media.hyper.seed to idle
+    t =    11.68s     Wait for media.hyper.seed to idle
+    t =    11.78s     Wait for media.hyper.seed to idle
+    t =    12.15s     Wait for media.hyper.seed to idle
+    t =    13.53s     Wait for media.hyper.seed to idle
+    t =    13.90s     Wait for media.hyper.seed to idle
+    t =    15.34s     Wait for media.hyper.seed to idle
+    t =    15.71s     Wait for media.hyper.seed to idle
+    t =    15.97s     Wait for media.hyper.seed to idle
+    t =    16.78s     Wait for media.hyper.seed to idle
+    t =    16.80s     Wait for media.hyper.seed to idle
+    t =    17.23s     Wait for media.hyper.seed to idle
+    t =    20.50s     Wait for media.hyper.seed to idle
+    t =    20.87s     Wait for media.hyper.seed to idle
+    t =    22.26s     Wait for media.hyper.seed to idle
+    t =    22.62s     Wait for media.hyper.seed to idle
+    t =    24.07s     Wait for media.hyper.seed to idle
+    t =    24.44s     Wait for media.hyper.seed to idle
+    t =    24.71s     Wait for media.hyper.seed to idle
+    t =    25.51s     Wait for media.hyper.seed to idle
+    t =    25.53s     Wait for media.hyper.seed to idle
+    t =    25.95s     Wait for media.hyper.seed to idle
+    t =    27.47s     Wait for media.hyper.seed to idle
+    t =    27.83s     Wait for media.hyper.seed to idle
+    t =    29.26s     Wait for media.hyper.seed to idle
+    t =    29.63s     Wait for media.hyper.seed to idle
+    t =    29.94s     Wait for media.hyper.seed to idle
+    t =    30.31s     Wait for media.hyper.seed to idle
+2026-12-04 07:28:20.870675+0100 AgentDeviceRunnerUITests-Runner[4656:7601439] CASE_START failure
+    t =    30.32s     Wait for media.hyper.seed to idle
+    t =    30.73s     Wait for media.hyper.seed to idle
+    t =    32.18s     Wait for media.hyper.seed to idle
+    t =    32.54s     Wait for media.hyper.seed to idle
+    t =    32.81s     Wait for media.hyper.seed to idle
+    t =    33.61s     Wait for media.hyper.seed to idle
+    t =    33.63s     Wait for media.hyper.seed to idle
+    t =    34.05s     Wait for media.hyper.seed to idle
+    t =    35.56s     Wait for media.hyper.seed to idle
+    t =    35.93s     Wait for media.hyper.seed to idle
+    t =    36.04s     Wait for media.hyper.seed to idle
+    t =    36.41s     Wait for media.hyper.seed to idle
+    t =    37.78s     Wait for media.hyper.seed to idle
+    t =    38.15s     Wait for media.hyper.seed to idle
+    t =    39.58s     Wait for media.hyper.seed to idle
+    t =    39.95s     Wait for media.hyper.seed to idle
+    t =    40.22s     Wait for media.hyper.seed to idle
+    t =    41.03s     Wait for media.hyper.seed to idle
+    t =    41.04s     Wait for media.hyper.seed to idle
+    t =    41.45s     Wait for media.hyper.seed to idle
+    t =    44.75s     Wait for media.hyper.seed to idle
+    t =    45.12s     Wait for media.hyper.seed to idle
+    t =    46.46s     Wait for media.hyper.seed to idle
+    t =    46.82s     Wait for media.hyper.seed to idle
+    t =    48.26s     Wait for media.hyper.seed to idle
+    t =    48.63s     Wait for media.hyper.seed to idle
+    t =    48.89s     Wait for media.hyper.seed to idle
+    t =    49.71s     Wait for media.hyper.seed to idle
+    t =    49.74s     Wait for media.hyper.seed to idle
+    t =    50.15s     Wait for media.hyper.seed to idle
+    t =    51.64s     Wait for media.hyper.seed to idle
+    t =    52.01s     Wait for media.hyper.seed to idle
+    t =    53.41s     Wait for media.hyper.seed to idle
+    t =    53.78s     Wait for media.hyper.seed to idle
+    t =    54.04s     Wait for media.hyper.seed to idle
+    t =    54.41s     Wait for media.hyper.seed to idle
+    t =    55.86s     Wait for media.hyper.seed to idle
+    t =    56.21s     Wait for media.hyper.seed to idle
+    t =    56.49s     Wait for media.hyper.seed to idle
+    t =    57.30s     Wait for media.hyper.seed to idle
+    t =    57.33s     Wait for media.hyper.seed to idle
+    t =    57.75s     Wait for media.hyper.seed to idle
+    t =   119.18s     Wait for media.hyper.seed to idle
+    t =   179.58s     Wait for media.hyper.seed to idle
+    t =   179.87s     Wait for media.hyper.seed to idle
+    t =   180.24s     Wait for media.hyper.seed to idle
+2026-12-04 07:30:51.901181+0100 AgentDeviceRunnerUITests-Runner[4656:7601439] ALL_NATIVE_GATED_PIN_ASSERTIONS_PASS
+Test Case '-[PinLifecycle testPinPopReopen]' passed (181.569 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.569 (181.573) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.569 (181.574) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 181.569 (181.575) seconds
+** TEST EXECUTE SUCCEEDED **

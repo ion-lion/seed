@@ -1,0 +1,15 @@
+Curated native contract outcomes (environment preamble omitted).
+
+test "the site home loads with its title and blocks": ok
+test "a child document pushes and Back returns home": ok
+test "the directory opens, search filters, and a row opens its document": ok
+test "an author chip opens the author's profile": ok
+test "an embed renders as a card and a query lists documents": ok
+test "a Card query renders a card grid with face piles": ok
+test "document rows name their authors": ok
+test "a failed load shows Retry and recovers": ok
+test "an hm deep link opens its document in Read, over the home": ok
+test "a site URL deep link resolves through the site's home account": ok
+test "a deep link that is not a document says so": ok
+test "a document's date shows (absolute when it is newer than the test clock)": ok
+12 passed, 0 failed

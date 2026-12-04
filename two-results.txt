@@ -1,0 +1,6 @@
+Curated native contract outcomes (environment preamble omitted).
+
+test "readable document from a gateway without a home never creates a pin": ok
+1 passed, 0 failed
+test "the selected identity and both pinned homes survive relaunch; removing one preserves the other": ok
+1 passed, 0 failed

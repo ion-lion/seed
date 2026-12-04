@@ -1,0 +1,9 @@
+GATED_FIXTURE_READY
+{"at":"2026-12-04T06:21:00.925Z","port":48341,"event":"REQUEST","path":"/hm/api/config","id":null}
+{"at":"2026-12-04T06:21:00.970Z","port":48341,"event":"REQUEST","path":"/api/Resource","id":"hm://site-A/glossary"}
+{"at":"2026-12-04T06:21:00.984Z","port":48341,"event":"REQUEST","path":"/api/Query","id":null}
+{"at":"2026-12-04T06:21:00.986Z","port":48341,"event":"REQUEST","path":"/api/Account","id":"site-A"}
+{"at":"2026-12-04T06:21:00.993Z","port":48341,"event":"REQUEST","path":"/api/ListComments","id":null}
+{"at":"2026-12-04T06:23:02.484Z","port":48341,"event":"REQUEST","path":"/hm/api/config","id":null}
+{"at":"2026-12-04T06:23:02.486Z","port":48341,"event":"REQUEST","path":"/api/Resource","id":"hm://site-A"}
+{"at":"2026-12-04T06:23:02.486Z","port":48341,"event":"ROOT_HELD","path":"/api/Resource","id":"hm://site-A"}

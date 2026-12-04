@@ -1,0 +1,18 @@
+2026-12-04T06:19:26Z
+clipper
+arm64
+Apple M5 Pro
+1.4.2
+6dca387b8ce1b86063519643fb43cdf72dba7c18
+BEGIN STATUS BEFORE
+END STATUS BEFORE
+d4db624084f97e8993f0c8d8d84288292e6ea0af775d44a99660f4d2993d16f0  mobile-exact/src/read/pin.ts
+5322c2c0bc0d59ce51bd31e3abdef1e47f407cfd9233544dee90a55b49045d0c  mobile-exact/src/read/load.ts
+5fbe099217c2a1a5adce473758121a168e4f6d443651234194076e79e0c53bcd  mobile-exact/src/read/client.ts
+611dad22a734463f2ea7ef95ee272aa36dc815ddaf8c8ec9959604fff7eda5cd  mobile-exact/src/read/ids.ts
+da90ad1629418d37742cb61d92af31dfb5c4b77d0ed47a13b0989b925b45b780  mobile-exact/src/read/markdown.ts
+0894d2e1494652f8ecb53832ff391676d5458a31e7c1c5035fac4932ddd9d12b  mobile-exact/src/read/superjson.ts
+999f99b5b6fd1e628bf71e356be0447437f0f43c0b250cb5f1fd7c9d6760763d  measurement-driver.ts
+BEGIN STATUS AFTER
+END STATUS AFTER
+6dca387b8ce1b86063519643fb43cdf72dba7c18

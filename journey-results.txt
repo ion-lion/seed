@@ -1,0 +1,21 @@
+Curated AX assertions from the recorded two-home journey; synthetic localhost fixture only.
+
+Tapped role=cell label="http://127.0.0.1:48231" (201, 304)
++ @e6-s120184 [navigation-bar] "Trail A"
++ @e15-s120184 [button] "Pinned: http://127.0.0.1:48231" [disabled]
+@e6 [navigation-bar] "Trail A"
+@e15 [button] "Pinned: http://127.0.0.1:48231" [disabled]
+@e6 [navigation-bar] "Trail A"
+Tapped role=cell label="http://127.0.0.1:48232" (201, 408)
++ @e6-s120192 [navigation-bar] "Trail B"
++ @e15-s120192 [button] "Pinned: http://127.0.0.1:48232" [disabled]
+@e6 [navigation-bar] "Trail B"
+@e15 [button] "Pinned: http://127.0.0.1:48232" [disabled]
+@e6 [navigation-bar] "Trail B"
+TWO_SITE_PASS
+Tapped role=cell label="http://127.0.0.1:48231" (201, 554)
++ @e6-s120202 [navigation-bar] "Trail A"
++ @e14-s120202 [button] "Pinned: http://127.0.0.1:48231" [disabled]
+@e6 [navigation-bar] "Trail A"
+@e14 [button] "Pinned: http://127.0.0.1:48231" [disabled]
+CLEAN_PASS

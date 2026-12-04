@@ -1,0 +1,392 @@
+[
+  {
+    "scale": 0,
+    "latencyMs": 0,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 0,
+      "paragraphs": 0,
+      "accountMentions": 0,
+      "documentMentions": 0,
+      "embeds": 0,
+      "queryBlocks": 0,
+      "queryRowsEach": 50,
+      "childRows": 0,
+      "homeAuthors": 0,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 0,
+      "distinctChildAuthors": 0,
+      "homeResponseBytes": 109
+    },
+    "coldMs": {
+      "min": 1.2001249999999999,
+      "median": 1.2927500000000016,
+      "max": 1.4266250000000014
+    },
+    "warmPinMs": {
+      "min": 0.00549999999999784,
+      "median": 0.006083000000000283,
+      "max": 0.006499999999999062
+    },
+    "warmOpenMs": {
+      "min": 0.0007079999999994868,
+      "median": 0.0008330000000000837,
+      "max": 0.001125000000001819
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 1,
+      "Query": 1
+    },
+    "coldRequests": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "distinctAccountIds": 0,
+    "peakFetchConcurrency": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "responseBytes": 173,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "scale": 1,
+    "latencyMs": 0,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 248,
+      "paragraphs": 200,
+      "accountMentions": 10,
+      "documentMentions": 10,
+      "embeds": 24,
+      "queryBlocks": 4,
+      "queryRowsEach": 50,
+      "childRows": 120,
+      "homeAuthors": 5,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 6,
+      "distinctChildAuthors": 12,
+      "homeResponseBytes": 113393
+    },
+    "coldMs": {
+      "min": 6.108583999999997,
+      "median": 6.284832999999999,
+      "max": 7.168541000000001
+    },
+    "warmPinMs": {
+      "min": 0.007875000000002075,
+      "median": 0.008874999999999744,
+      "max": 0.009707999999999828
+    },
+    "warmOpenMs": {
+      "min": 0.0008330000000000837,
+      "median": 0.0009579999999971278,
+      "max": 0.0010839999999987526
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 25,
+      "Account": 99,
+      "ResourceMetadata": 10,
+      "QueryBlock": 4,
+      "Query": 1
+    },
+    "coldRequests": [
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "distinctAccountIds": 33,
+    "peakFetchConcurrency": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "responseBytes": 192386,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "scale": 4,
+    "latencyMs": 0,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 992,
+      "paragraphs": 800,
+      "accountMentions": 40,
+      "documentMentions": 40,
+      "embeds": 96,
+      "queryBlocks": 16,
+      "queryRowsEach": 50,
+      "childRows": 480,
+      "homeAuthors": 5,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 24,
+      "distinctChildAuthors": 48,
+      "homeResponseBytes": 453533
+    },
+    "coldMs": {
+      "min": 13.203958,
+      "median": 13.347584000000001,
+      "max": 14.042874999999999
+    },
+    "warmPinMs": {
+      "min": 0.011375000000001023,
+      "median": 0.01249999999999929,
+      "max": 0.01683299999999832
+    },
+    "warmOpenMs": {
+      "min": 0.001041999999998211,
+      "median": 0.0012500000000024158,
+      "max": 0.0025410000000007926
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 97,
+      "Account": 381,
+      "ResourceMetadata": 40,
+      "QueryBlock": 16,
+      "Query": 1
+    },
+    "coldRequests": [
+      536,
+      536,
+      536,
+      536,
+      536
+    ],
+    "distinctAccountIds": 117,
+    "peakFetchConcurrency": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "responseBytes": 771002,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "scale": 0,
+    "latencyMs": 25,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 0,
+      "paragraphs": 0,
+      "accountMentions": 0,
+      "documentMentions": 0,
+      "embeds": 0,
+      "queryBlocks": 0,
+      "queryRowsEach": 50,
+      "childRows": 0,
+      "homeAuthors": 0,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 0,
+      "distinctChildAuthors": 0,
+      "homeResponseBytes": 109
+    },
+    "coldMs": {
+      "min": 80.065,
+      "median": 81.875041,
+      "max": 83.362208
+    },
+    "warmPinMs": {
+      "min": 0.009833000000000425,
+      "median": 0.011083999999996763,
+      "max": 0.020541999999991845
+    },
+    "warmOpenMs": {
+      "min": 0.0007920000000041227,
+      "median": 0.0008749999999935199,
+      "max": 0.002291999999997074
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 1,
+      "Query": 1
+    },
+    "coldRequests": [
+      3,
+      3,
+      3,
+      3,
+      3
+    ],
+    "distinctAccountIds": 0,
+    "peakFetchConcurrency": [
+      1,
+      1,
+      1,
+      1,
+      1
+    ],
+    "responseBytes": 173,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "scale": 1,
+    "latencyMs": 25,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 248,
+      "paragraphs": 200,
+      "accountMentions": 10,
+      "documentMentions": 10,
+      "embeds": 24,
+      "queryBlocks": 4,
+      "queryRowsEach": 50,
+      "childRows": 120,
+      "homeAuthors": 5,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 6,
+      "distinctChildAuthors": 12,
+      "homeResponseBytes": 113393
+    },
+    "coldMs": {
+      "min": 140.44216699999998,
+      "median": 143.947291,
+      "max": 144.509042
+    },
+    "warmPinMs": {
+      "min": 0.018292000000002417,
+      "median": 0.01849999999998886,
+      "max": 0.021584000000018477
+    },
+    "warmOpenMs": {
+      "min": 0.002125000000006594,
+      "median": 0.002292000000011285,
+      "max": 0.0027089999999816428
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 25,
+      "Account": 99,
+      "ResourceMetadata": 10,
+      "QueryBlock": 4,
+      "Query": 1
+    },
+    "coldRequests": [
+      140,
+      140,
+      140,
+      140,
+      140
+    ],
+    "distinctAccountIds": 33,
+    "peakFetchConcurrency": [
+      89,
+      89,
+      89,
+      89,
+      89
+    ],
+    "responseBytes": 192386,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  },
+  {
+    "scale": 4,
+    "latencyMs": 25,
+    "n": 5,
+    "fixture": {
+      "homeBlocks": 992,
+      "paragraphs": 800,
+      "accountMentions": 40,
+      "documentMentions": 40,
+      "embeds": 96,
+      "queryBlocks": 16,
+      "queryRowsEach": 50,
+      "childRows": 480,
+      "homeAuthors": 5,
+      "embeddedAuthorsPerCard": 3,
+      "distinctEmbeddedAuthors": 24,
+      "distinctChildAuthors": 48,
+      "homeResponseBytes": 453533
+    },
+    "coldMs": {
+      "min": 157.08320899999998,
+      "median": 159.235792,
+      "max": 160.23545900000002
+    },
+    "warmPinMs": {
+      "min": 0.03450000000000841,
+      "median": 0.03899999999998727,
+      "max": 0.0437909999999988
+    },
+    "warmOpenMs": {
+      "min": 0.0022919999999828633,
+      "median": 0.002458000000018501,
+      "max": 0.0025420000000053733
+    },
+    "coldCounts": {
+      "config": 1,
+      "Resource": 97,
+      "Account": 381,
+      "ResourceMetadata": 40,
+      "QueryBlock": 16,
+      "Query": 1
+    },
+    "coldRequests": [
+      536,
+      536,
+      536,
+      536,
+      536
+    ],
+    "distinctAccountIds": 117,
+    "peakFetchConcurrency": [
+      341,
+      341,
+      341,
+      341,
+      341
+    ],
+    "responseBytes": 771002,
+    "warmRequests": [
+      0,
+      0,
+      0,
+      0,
+      0
+    ]
+  }
+]

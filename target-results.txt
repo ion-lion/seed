@@ -1,0 +1,12 @@
+Curated native contract outcomes (environment preamble omitted).
+
+test "start page keeps a pinned site home through reload without changing identity or server": ok
+test "a failed visit is not pinnable and Back restores address entry on the start page": ok
+2 passed, 0 failed
+test "open a typed Seed site URL in the native reader and return": ok
+test "invalid URL stays editable; cancel returns to the same document": ok
+test "failed site loading exposes retry and never substitutes the default home": ok
+test "a submitted revision cannot apply to an edited or reopened form with identical text": ok
+4 passed, 0 failed
+test "Activity thread fetch and reply use the configured server, not the covered document origin": ok
+1 passed, 0 failed

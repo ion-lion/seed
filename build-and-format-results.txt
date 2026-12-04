@@ -1,0 +1,7 @@
+Recorded validation of 6dca387b8ce1b86063519643fb43cdf72dba7c18.
+compiler: exit 0
+standalone-build: exit 0
+restore-build: exit 0
+Compiler warnings: existing positional row key in me.contract; accent-color platform behavior in app.contract.
+Checking formatting...
+All matched files use Prettier code style!

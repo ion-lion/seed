@@ -1,0 +1,55 @@
+Curated native event/outcome excerpt, not a full log. Paths omitted. VoiceOver activation is NOT verified.
+
+Test Case '-[VoiceOverProbe testVoiceOverFocusWithNativeActions]' started.
+    t =     1.88s         Wait for media.hyper.seed to idle
+2026-12-04 07:26:07.375787+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] FOCUS_PROBE_PRIOR enabled=0
+2026-12-04 07:26:09.558966+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_CURRENT speech=Seed Open site Button error=(null)
+2026-12-04 07:26:10.091706+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 0 speech=Seed Heading error=(null)
+2026-12-04 07:26:10.609225+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 1 speech=Use browser start page Button error=(null)
+2026-12-04 07:26:10.609481+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_HOME_FOCUS Use browser start page Button
+    t =    11.68s     Wait for media.hyper.seed to idle
+    t =    12.06s     Wait for media.hyper.seed to idle
+2026-12-04 07:26:19.344031+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_CURRENT speech=Seed Start page Heading error=(null)
+2026-12-04 07:26:19.873486+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 0 speech=Enter a Seed address Button error=(null)
+2026-12-04 07:26:19.873670+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_START_FOCUS Enter a Seed address Button
+2026-12-04 07:26:20.386139+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_BACK Start page Heading
+    t =    21.99s     Wait for media.hyper.seed to idle
+    t =    22.37s     Wait for media.hyper.seed to idle
+2026-12-04 07:26:30.003488+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_CURRENT speech=Seed Activate to dismiss pop-up window. Button error=(null)
+2026-12-04 07:26:30.536827+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 0 speech=Cancel Button error=(null)
+2026-12-04 07:26:30.536991+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_FORM_FOCUS Cancel Button
+    t =    31.60s     Wait for media.hyper.seed to idle
+    t =    31.97s     Wait for media.hyper.seed to idle
+    t =    32.32s     Wait for media.hyper.seed to idle
+    t =    32.69s     Wait for media.hyper.seed to idle
+    t =    33.04s     Wait for media.hyper.seed to idle
+    t =    33.40s     Wait for media.hyper.seed to idle
+    t =    33.78s     Wait for media.hyper.seed to idle
+    t =    34.60s     Wait for media.hyper.seed to idle
+    t =    34.63s     Wait for media.hyper.seed to idle
+    t =    35.05s     Wait for media.hyper.seed to idle
+2026-12-04 07:26:42.736602+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_CURRENT speech=Seed Start page Back button error=(null)
+2026-12-04 07:26:43.261669+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 0 speech=Glossary Heading error=(null)
+2026-12-04 07:26:43.773571+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 1 speech=Open site Button error=(null)
+2026-12-04 07:26:44.289960+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 2 speech=Directory Button error=(null)
+2026-12-04 07:26:44.804189+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 3 speech=Discussion Button error=(null)
+2026-12-04 07:26:45.309564+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 4 speech=Share Button error=(null)
+2026-12-04 07:26:45.823862+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] VO_FORWARD 5 speech=Pin site: http://127.0.0.1:48341 Button error=(null)
+2026-12-04 07:26:45.823953+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_PIN_FOCUS Pin site: http://127.0.0.1:48341 Button
+2026-12-04 07:26:46.336807+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_PIN_BACK Share Button
+    t =    47.91s     Wait for media.hyper.seed to idle
+    t =    48.29s     Wait for media.hyper.seed to idle
+2026-12-04 07:26:53.526675+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] NATIVE_TAP_PIN_ACTION_PASS_NOT_VO_ACTIVATION
+2026-12-04 07:26:53.613348+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] ACTUAL_VO_FOCUS_WITH_NATIVE_ACTIONS_PASS
+2026-12-04 07:26:58.738210+0100 AgentDeviceRunnerUITests-Runner[4046:7596053] FOCUS_RESTORE ok=1 enabled=0 error=(null)
+    t =    54.70s     Wait for media.hyper.seed to idle
+    t =    55.07s     Wait for media.hyper.seed to idle
+    t =    55.39s     Wait for media.hyper.seed to idle
+    t =    55.75s     Wait for media.hyper.seed to idle
+    t =    55.78s     Wait for media.hyper.seed to idle
+    t =    56.17s     Wait for media.hyper.seed to idle
+Test Case '-[VoiceOverProbe testVoiceOverFocusWithNativeActions]' passed (56.399 seconds).
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.399 (56.401) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.399 (56.401) seconds
+	 Executed 1 test, with 0 failures (0 unexpected) in 56.399 (56.402) seconds
+** TEST EXECUTE SUCCEEDED **

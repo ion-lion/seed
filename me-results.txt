@@ -1,0 +1,16 @@
+Curated native contract outcomes (environment preamble omitted).
+
+test "me: empty state offers create and import": ok
+test "me: create shows 12 words, needs the confirmation, then is listed and current": ok
+test "me: an invalid phrase is refused with the reason": ok
+test "me: import a phrase, import a key file, switch, remove after asking": ok
+test "me: a duplicate name is refused": ok
+test "me: identity detail exports the key file after asking, and removes": ok
+test "me: the chosen server persists across a relaunch": ok
+test "me: a bad server address is refused": ok
+test "me: a custom server is checked against its /hm/api/config before it is used": ok
+test "me: rename the key, refusing a bad name": ok
+test "me: an exported key shows only on its own identity's screen": ok
+test "me: a connected custom server is saved, picked again, kept across a relaunch and swiped away": ok
+test "me: an unnamed identity shows its short id once, and its account ID copies and shares": ok
+13 passed, 0 failed

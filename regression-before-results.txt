@@ -1,0 +1,20 @@
+Curated outcome lines from regression-before.log; source excerpts and local paths omitted.
+
+(pass) reading a direct document does not imply that the gateway has a site home [1.39ms]
+(fail) an explicit pin verifies the selected origin without caching a partial reader page [0.53ms]
+(fail) Pin makes two requests regardless of rich home size (1) [1.63ms]
+(fail) Pin makes two requests regardless of rich home size (40) [1.73ms]
+(fail) registered but missing home cannot be pinned and can be retried [0.52ms]
+(fail) registered but http home cannot be pinned and can be retried [0.08ms]
+(fail) registered but network home cannot be pinned and can be retried [0.07ms]
+(fail) registered but unreadable home cannot be pinned and can be retried [0.06ms]
+(fail) registered but empty-document home cannot be pinned and can be retried [0.45ms]
+(fail) registered but redirect-missing home cannot be pinned and can be retried [0.09ms]
+(fail) Pin never trusts cached registration or a previously rendered home [0.15ms]
+(fail) Pin shares the reader's bounded valid redirect resolution [0.15ms]
+(pass) Pin shares the reader's bounded loop redirect resolution [0.04ms]
+(pass) Pin shares the reader's bounded long redirect resolution [0.04ms]
+ 3 pass
+ 11 fail
+ 235 expect() calls
+Ran 14 tests across 1 file. [79.00ms]

@@ -1,0 +1,23 @@
+Curated native event/outcome excerpt, not a full log. Paths omitted. VoiceOver activation is NOT verified.
+
+Test Case '-[PinLifecycle testPinPopReopen]' started.
+    t =     2.00s         Wait for media.hyper.seed to idle
+    t =     4.55s     Wait for media.hyper.seed to idle
+    t =     4.93s     Wait for media.hyper.seed to idle
+2026-12-04 07:20:57.155020+0100 AgentDeviceRunnerUITests-Runner[1588:7583458] CASE_START success
+    t =     4.94s     Wait for media.hyper.seed to idle
+    t =     5.36s     Wait for media.hyper.seed to idle
+    t =     6.86s     Wait for media.hyper.seed to idle
+    t =     7.23s     Wait for media.hyper.seed to idle
+    t =     7.64s     Wait for media.hyper.seed to idle
+    t =     8.45s     Wait for media.hyper.seed to idle
+    t =     8.48s     Wait for media.hyper.seed to idle
+    t =     8.89s     Wait for media.hyper.seed to idle
+    t =    70.07s     Wait for media.hyper.seed to idle
+    t =   130.46s     Wait for media.hyper.seed to idle
+[local-test-path]:35: error: -[PinLifecycle testPinPopReopen] : ((app.buttons[label].enabled) is false) failed
+Test Case '-[PinLifecycle testPinPopReopen]' failed (190.783 seconds).
+	 Executed 1 test, with 1 failure (0 unexpected) in 190.783 (190.785) seconds
+	 Executed 1 test, with 1 failure (0 unexpected) in 190.783 (190.785) seconds
+	 Executed 1 test, with 1 failure (0 unexpected) in 190.783 (190.786) seconds
+** TEST EXECUTE FAILED **
