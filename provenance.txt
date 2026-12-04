@@ -1,0 +1,27 @@
+Fri Dec  4 07:25:05 UTC 2026
+/Users/ionexact/Code/read13-integrated/frontend/apps/mobile-exact
+2b57ffc159ae5e3eda89dd1f4430e3a0d4fb5be6
+Exact pin: 94b8671f70fe2e25b307a40e7fce66dc27c9f802
+Exact checkout: 94b8671f70fe2e25b307a40e7fce66dc27c9f802
+ M app.contract
+ M app.test.contract
+ M app.ts
+ M browser-trails.test.contract
+ M discuss.test.contract
+ M open-site-activity.test.contract
+ M open-site.test.contract
+ M read-start.contract
+ M read-start.test.contract
+ M read.test.contract
+ M src/read/sources.ts
+ M tools/pinned-sites/gateway.contract.in
+ M tools/pinned-sites/multisite.contract.in
+ M tools/pinned-sites/test-ios.ts
+ M web-page.contract
+?? src/read/__tests__/recents-store.test.ts
+?? tools/pinned-sites/recents.contract.in
+?? tools/test-recents-device.py
+== Devices ==
+-- iOS 27.0 --
+    Ion Seed Exact (032E400E-A0D2-479F-9D3F-A3ABB3B5991F) (Booted) 
+-- iOS 27.1 --

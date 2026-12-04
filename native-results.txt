@@ -1,0 +1,8 @@
+PASS Seed successful visit retains full query/fragment
+PASS native redirect records final URL only; guest title is not a trusted label
+PASS full web address reopens after app relaunch; same-document navigation records new exact URL
+PASS failed navigation is excluded and Share remains disabled
+PASS abandoned provisional visit excluded
+PASS clear survives real app relaunch
+
+Harness warnings: native snapshots used private-AX/XCTest fallback. The deliberately abandoned held response logged BrokenPipeError after the view closed; all six checkpoint assertions completed. This is not a warning-free run.

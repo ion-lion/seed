@@ -1,0 +1,10 @@
+test "readable document from a gateway without a home never creates a pin": ok
+1 passed, 0 failed
+test "the selected identity and both pinned homes survive relaunch; removing one preserves the other": ok
+test "successful recent visits are newest first, bounded to 32 and deduplicated by exact address": ok
+test "documents at the same path on different sites remain distinct recent destinations": ok
+3 passed, 0 failed
+test "fresh unsigned default stays New tab with no home read": ok
+test "local Seed visit preserves suffix, persists, reopens, deduplicates, and clears": ok
+test "local failed document is not a recent": ok
+3 passed, 0 failed
