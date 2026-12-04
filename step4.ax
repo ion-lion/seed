@@ -1,0 +1,22 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 17 nodes
+@e1 [application] "Seed"
+@e2 [other] "Toolbar"
+@e3 [other] "Return to reader"
+@e4 [navigation-bar] "Return to reader"
+@e5 [button] "Return to reader"
+@e6 [text] "Web page"
+@e7 [other] "Web content"
+@e8 [webview] "Frame test"
+@e9 [other] "Frame test"
+@e10 [heading] "Real frame result" [focused]
+@e11 [other] "Web address: Not secure · http://127.0.0.1:55460"
+@e12 [other] "Web navigation"
+@e13 [button] "Back to reader"
+@e14 [button] "Forward" [disabled]
+@e15 [button] "Reload"
+@e16 [button] "Share"
+@e17 [toolbar] "Toolbar"
+
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.

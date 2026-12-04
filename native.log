@@ -1,0 +1,17 @@
+[0mdirenv: loading ~/.config/seed-exact/.envrc
+127.0.0.1 - - [04/Dec/2026 05:10:19] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:19] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:19] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:19] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:21] "GET /recovery.html?attempt=same-address HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:10:37] "GET /result.html HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:10:39] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:39] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:39] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:39] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:10:42] "GET /recovery.html?attempt=same-address HTTP/1.1" 200 -
+127.0.0.1 - - [04/Dec/2026 05:10:55] "GET /launch.html HTTP/1.1" 302 -
+127.0.0.1 - - [04/Dec/2026 05:10:55] "GET /result.html HTTP/1.1" 200 -
+PASS first load: http://127.0.0.1:56495/recovery.html?attempt=same-address dropped → Retry → same address; Share disabled until commit; returned to Hypermedia
+PASS later link: http://127.0.0.1:57313/recovery.html?attempt=same-address dropped → Retry → same address; Share disabled until commit; returned to Hypermedia
+PASS http://127.0.0.1:57512/launch.html → http://127.0.0.1:57511; Share enabled; Back → Hypermedia

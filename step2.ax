@@ -1,0 +1,20 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 15 nodes
+@e1 [application] "Seed"
+@e2 [other] "Toolbar"
+@e3 [other] "Return to reader"
+@e4 [navigation-bar] "Return to reader"
+@e5 [button] "Return to reader"
+@e6 [text] "Web page"
+@e7 [other] "Web content"
+@e8 [webview]
+@e9 [other] "Web address: Couldn’t load the web page."
+@e10 [other] "Web navigation"
+@e11 [button] "Back to reader"
+@e12 [button] "Forward" [disabled]
+@e13 [button] "Retry"
+@e14 [button] "Share" [disabled]
+@e15 [toolbar] "Toolbar"
+
+Warning: Simulator AX snapshot unavailable (remote-content-boundary); used XCTest for this app generation.

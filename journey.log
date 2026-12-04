@@ -1,0 +1,12 @@
+[0mdirenv: loading ~/.config/seed-exact/.envrc
+Note: No display specified. Defaulting to display: 0615F680-7586-440A-B553-4CFF793B95E5 (screenID: 1, name: LCD)
+Recording started
+127.0.0.1 - - [04/Dec/2026 05:09:02] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:09:02] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:09:02] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:09:02] Drop GET /recovery.html?attempt=same-address before response headers
+127.0.0.1 - - [04/Dec/2026 05:09:06] "GET /recovery.html?attempt=same-address HTTP/1.1" 200 -
+Recording completed. Writing to disk.
+
+Wrote video to: /Users/ionexact/read13-evidence/retry-final/recovery.mp4
+PASS first load: http://127.0.0.1:55460/recovery.html?attempt=same-address dropped → Retry → same address; Share disabled until commit; returned to Hypermedia

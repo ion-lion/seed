@@ -1,0 +1,8 @@
+/Users/ionexact/Code/Seed-read13/frontend/apps/mobile-exact
+0e92bdfb4ef31cd6a511c5dd387fbf57b8c0172d
+## ion/mobile-browser-trails
+94b8671f70fe2e25b307a40e7fce66dc27c9f802
+-- iOS 27.0 --
+    Ion Seed Exact (032E400E-A0D2-479F-9D3F-A3ABB3B5991F) (Booted) 
+1.4.2
+Fri Dec  4 04:07:45 UTC 2026

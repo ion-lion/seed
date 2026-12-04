@@ -1,0 +1,44 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 37 visible nodes
+@e1 [application] "Seed"
+@e2 [scroll-area] [scrollable]
+@e3 [other] "app"
+@e4 [other] "exact-navigation-65F717FC-804E-4EE4-B52E-072EC6D23CCE"
+@e5 [other] "exact-navigation-384A3B11-5A48-4168-9C8B-D7A4D571013D"
+@e6 [navigation-bar] "Hypermedia"
+@e7 [button] "Open site"
+@e8 [button] "Directory"
+@e9 [button] "Discussion, 49 comments"
+@e10 [button] "Share"
+@e11 [text] "Hypermedia"
+@e12 [other] "doc-content"
+@e13 [scroll-area] [scrollable]
+  [content below scroll-area hidden]
+@e14 [text] "This site explains the Hypermedia protocol and the Seed software that runs it, in plain words first and exact detail after."
+@e15 [link] "z6Mkfz…AsmB"
+@e16 [link] "Eric Vicenti"
+@e17 [link] "Eric Vicenti"
+@e18 [link] "Gabo Beaumont"
+@e19 [text] "z6Mkfz…AsmB, Eric Vicenti, Gabo Beaumont"
+@e20 [text] "Nov 19, 2026"
+@e21 [link] "49 comments"
+@e22 [other] "block-0"
+@e23 [text] "Hypermedia is a way to publish [documents](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fdocuments) and [discussions](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fcomments) that belong to the people who write them. No server is in charge. Your [account](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fidentity) is a key that you hold, and you [sign](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fblobs) everything you publish with it. A [link](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Furls) can point at one exact version of a document, at one [block](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fblocks) such as a paragraph, or at a few words inside it. Anyone who holds a copy can serve it, and anyone can check that it is real."
+@e24 [other] "block-1"
+@e25 [text] "Seed is the open-source software that runs the protocol. Think of HTTP and a browser: Hypermedia is the protocol, and Seed is one program that speaks it. Seed has several parts:"
+@e26 [other] "block-2"
+@e27 [text] "•"
+@e28 [text] "The [daemon](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fsoftware%2Fdaemon) stores the data and syncs it with other computers over a [peer-to-peer network](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fprotocol%2Fnetwork)."
+@e29 [other] "block-3"
+@e30 [text] "•"
+@e31 [text] "The [Seed app](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fsoftware%2Fdesktop) and the [web app](/d/z6MkfzKMhF9k1oPaQsShWAg8xJzbWf5kaZgn1MkeZvhcAsmB%2Fsoftware%2Fweb) are where you read, write and discuss."
+@e32 [toolbar] "Toolbar"
+@e33 [tab-bar] "Tab Bar"
+@e34 [button] "Read" [selected]
+@e35 [button] "Activity"
+@e36 [button] "Agents"
+@e37 [button] "Me"
+
+Warning: Detected an overly complex or slow accessibility tree. Fell back to the private-ax snapshot backend. It is OK to continue; use --json to inspect snapshotQuality.reason if you need recovery details.
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.
