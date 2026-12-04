@@ -1,0 +1,14 @@
+./AppIcon60x60@2x.png: OK
+./AppIcon60x60@3x.png: OK
+./AppIcon76x76@2x~ipad.png: OK
+./AppIcon83.5x83.5@2x~ipad.png: OK
+./Frameworks/libexact_midi.dylib: OK
+./Frameworks/libexact_sound.dylib: OK
+./Frameworks/libexact_svg.dylib: OK
+./Frameworks/libexact_video.dylib: OK
+./Frameworks/libexact_web.dylib: OK
+./Info.plist: OK
+./Seed: OK
+./_CodeSignature/CodeResources: OK
+./assets/icon-1024.png: OK
+./receipt.json: OK

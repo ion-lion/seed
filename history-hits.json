@@ -1,0 +1,274 @@
+[
+  {
+    "category": "large",
+    "appearance": "light",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 26.66666666666667,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      49,
+      797
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "large",
+    "appearance": "light",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 123.66666666666669,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      146,
+      797
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "large",
+    "appearance": "light",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 26.66666666666667,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      49,
+      839
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "large",
+    "appearance": "light",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 123.66666666666669,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      146,
+      839
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "large",
+    "appearance": "dark",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 26.66666666666667,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      49,
+      797
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "large",
+    "appearance": "dark",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 123.66666666666669,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      146,
+      797
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "large",
+    "appearance": "dark",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 26.66666666666667,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      49,
+      839
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "large",
+    "appearance": "dark",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 123.66666666666669,
+      "y": 796,
+      "width": 44,
+      "height": 44
+    },
+    "tapPt": [
+      146,
+      839
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "light",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 15,
+      "y": 666.3333333333334,
+      "width": 93.33333333333333,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      62,
+      683
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "light",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 138.66666666666666,
+      "y": 666.3333333333334,
+      "width": 93.33333333333334,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      185,
+      683
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "light",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 15,
+      "y": 666.3333333333334,
+      "width": 93.33333333333333,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      62,
+      727
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "light",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 138.66666666666666,
+      "y": 666.3333333333334,
+      "width": 93.33333333333334,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      185,
+      727
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "dark",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 15,
+      "y": 666.3333333333334,
+      "width": 93.33333333333333,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      62,
+      683
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "dark",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 138.66666666666666,
+      "y": 666.3333333333334,
+      "width": 93.33333333333334,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      185,
+      683
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "dark",
+    "id": "trail-back",
+    "rectPt": {
+      "x": 15,
+      "y": 666.3333333333334,
+      "width": 93.33333333333333,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      62,
+      727
+    ],
+    "observed": "Step one",
+    "persistedCursor": 0
+  },
+  {
+    "category": "accessibility-extra-extra-extra-large",
+    "appearance": "dark",
+    "id": "trail-forward",
+    "rectPt": {
+      "x": 138.66666666666666,
+      "y": 666.3333333333334,
+      "width": 93.33333333333334,
+      "height": 77.66666666666663
+    },
+    "tapPt": [
+      185,
+      727
+    ],
+    "observed": "Step two",
+    "persistedCursor": 1
+  }
+]

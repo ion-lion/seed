@@ -1,0 +1,4 @@
+VO_KEY_INITIAL enabled=0
+VO_FOCUS id=trail-address speech=Address and controls Button
+VO_KEY_RESULT id=trail-address controlOptionSpace=1 destination=0 enabled=1
+VO_DISABLE context=keyboard-finally ok=1 enabled=0

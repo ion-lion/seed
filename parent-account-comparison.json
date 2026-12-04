@@ -1,0 +1,146 @@
+[
+  {
+    "size": "large",
+    "appearance": "light",
+    "points": [
+      {
+        "id": "me-agents",
+        "source": "identity",
+        "axFramePt": [
+          16,
+          553,
+          370,
+          52
+        ],
+        "tapPt": [
+          201,
+          579
+        ],
+        "expected": "agents",
+        "observed": [
+          "agents"
+        ],
+        "visibleNativeBars": [
+          "Agents"
+        ],
+        "emptyMarkerVisible": false
+      },
+      {
+        "id": "agents-return",
+        "source": "agents",
+        "axFramePt": [
+          20,
+          82,
+          36,
+          36
+        ],
+        "tapPt": [
+          38,
+          100
+        ],
+        "expected": "identity",
+        "observed": [
+          "identity"
+        ],
+        "visibleNativeBars": [
+          "Identity and settings"
+        ],
+        "emptyMarkerVisible": true
+      },
+      {
+        "id": "identity-close",
+        "source": "identity",
+        "axFramePt": [
+          20,
+          82,
+          68.33333333333333,
+          36
+        ],
+        "tapPt": [
+          54,
+          100
+        ],
+        "expected": "browser",
+        "observed": [
+          "browser"
+        ],
+        "visibleNativeBars": [
+          "New tab"
+        ],
+        "emptyMarkerVisible": false
+      }
+    ]
+  },
+  {
+    "size": "accessibility-extra-extra-extra-large",
+    "appearance": "dark",
+    "points": [
+      {
+        "id": "me-agents",
+        "source": "identity",
+        "axFramePt": [
+          16,
+          750.9999999999999,
+          370,
+          123.00000000000011
+        ],
+        "tapPt": [
+          201,
+          812
+        ],
+        "expected": "agents",
+        "observed": [
+          "agents"
+        ],
+        "visibleNativeBars": [
+          "Agents"
+        ],
+        "emptyMarkerVisible": false
+      },
+      {
+        "id": "agents-return",
+        "source": "agents",
+        "axFramePt": [
+          20,
+          82,
+          40.333333333333336,
+          36
+        ],
+        "tapPt": [
+          40,
+          100
+        ],
+        "expected": "identity",
+        "observed": [
+          "identity"
+        ],
+        "visibleNativeBars": [
+          "Identity and settings"
+        ],
+        "emptyMarkerVisible": false
+      },
+      {
+        "id": "identity-close",
+        "source": "identity",
+        "axFramePt": [
+          20,
+          82,
+          77.33333333333333,
+          36
+        ],
+        "tapPt": [
+          59,
+          100
+        ],
+        "expected": "browser",
+        "observed": [
+          "browser"
+        ],
+        "visibleNativeBars": [
+          "New tab"
+        ],
+        "emptyMarkerVisible": false
+      }
+    ]
+  }
+]

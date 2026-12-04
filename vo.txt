@@ -1,0 +1,18 @@
+VO_INITIAL enabled=0
+VO_FOCUS id=trail-address speech=Address and controls Button
+VO_DISABLE context=trail-address ok=1 enabled=0
+VO_OFF_DESTINATION after=trail-address id=browser-inbox observed=1 (not VoiceOver activation)
+VO_FOCUS id=browser-inbox speech=Inbox Button
+VO_DISABLE context=browser-inbox ok=1 enabled=0
+VO_OFF_DESTINATION after=browser-inbox id=inbox-close observed=1 (not VoiceOver activation)
+VO_FOCUS id=inbox-close speech=Close Inbox Button
+VO_DISABLE context=inbox-close ok=1 enabled=0
+VO_OFF_DESTINATION after=inbox-close id=trail-address observed=1 (not VoiceOver activation)
+VO_OFF_DESTINATION after=trail-address-reopen id=browser-identity observed=1 (not VoiceOver activation)
+VO_FOCUS id=browser-identity speech=Identity · No identity selected Button
+VO_DISABLE context=browser-identity ok=1 enabled=0
+VO_OFF_DESTINATION after=browser-identity id=identity-close observed=1 (not VoiceOver activation)
+VO_FOCUS id=identity-close speech=Close Identity and settings Button
+VO_DISABLE context=identity-close ok=1 enabled=0
+VO_OFF_DESTINATION after=identity-close id=trail-address observed=1 (not VoiceOver activation)
+VO_DISABLE context=finally ok=1 enabled=0

@@ -1,0 +1,1391 @@
+{
+  "schema": "read13-native-coordinate-targets/1",
+  "units": "logical iOS points; visible regular AX rect and actual coordinate taps",
+  "cases": {
+    "light-large": {
+      "requested": {
+        "appearance": "light",
+        "dynamicType": "large"
+      },
+      "targets": {
+        "dock/address": [
+          {
+            "target": "trail-address",
+            "slot": "x-",
+            "from": "browser",
+            "expected": "controls",
+            "dispatch": true,
+            "observed": "controls",
+            "visibleAXRectPt": {
+              "x": 220.66666666666666,
+              "y": 796,
+              "width": 49.99999999999997,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 818
+            },
+            "status": "activated"
+          },
+          {
+            "target": "trail-address",
+            "slot": "x+",
+            "from": "browser",
+            "expected": "controls",
+            "dispatch": true,
+            "observed": "controls",
+            "visibleAXRectPt": {
+              "x": 220.66666666666666,
+              "y": 796,
+              "width": 49.99999999999997,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 267,
+              "y": 818
+            },
+            "status": "activated"
+          },
+          {
+            "target": "trail-address",
+            "slot": "y-",
+            "from": "browser",
+            "expected": "controls",
+            "dispatch": true,
+            "observed": "controls",
+            "visibleAXRectPt": {
+              "x": 220.66666666666666,
+              "y": 796,
+              "width": 49.99999999999997,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 245,
+              "y": 797
+            },
+            "status": "activated"
+          },
+          {
+            "target": "trail-address",
+            "slot": "y+",
+            "from": "browser",
+            "expected": "controls",
+            "dispatch": true,
+            "observed": "controls",
+            "visibleAXRectPt": {
+              "x": 220.66666666666666,
+              "y": 796,
+              "width": 49.99999999999997,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 245,
+              "y": 839
+            },
+            "status": "activated"
+          }
+        ],
+        "controls/inbox": [
+          {
+            "target": "browser-inbox",
+            "slot": "x-",
+            "from": "controls",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 167,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 193
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-inbox",
+            "slot": "x+",
+            "from": "controls",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 167,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 193
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-inbox",
+            "slot": "y-",
+            "from": "controls",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 167,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 171
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-inbox",
+            "slot": "y+",
+            "from": "controls",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 167,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 215
+            },
+            "status": "activated"
+          }
+        ],
+        "inbox/open-identity": [
+          {
+            "target": "activity-open-me",
+            "slot": "x-",
+            "from": "inbox",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 24,
+              "y": 256,
+              "width": 354,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 280
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "activity-open-me",
+            "slot": "x+",
+            "from": "inbox",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 24,
+              "y": 256,
+              "width": 354,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 280
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "activity-open-me",
+            "slot": "y-",
+            "from": "inbox",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 24,
+              "y": 256,
+              "width": 354,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 258
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "activity-open-me",
+            "slot": "y+",
+            "from": "inbox",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 24,
+              "y": 256,
+              "width": 354,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 302
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          }
+        ],
+        "identity/close-to-inbox": [
+          {
+            "target": "identity-close",
+            "slot": "x-",
+            "from": "identity",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 194,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 220
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "x+",
+            "from": "identity",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 194,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 220
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "y-",
+            "from": "identity",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 194,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 198
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "y+",
+            "from": "identity",
+            "expected": "inbox",
+            "dispatch": true,
+            "observed": "inbox",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 194,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 242
+            },
+            "status": "activated"
+          }
+        ],
+        "inbox/close-to-browser": [
+          {
+            "target": "inbox-close",
+            "slot": "x-",
+            "from": "inbox",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 67.33333333333333,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 28,
+              "y": 208
+            },
+            "status": "activated"
+          },
+          {
+            "target": "inbox-close",
+            "slot": "x+",
+            "from": "inbox",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 67.33333333333333,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 72,
+              "y": 208
+            },
+            "status": "activated"
+          },
+          {
+            "target": "inbox-close",
+            "slot": "y-",
+            "from": "inbox",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 67.33333333333333,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 50,
+              "y": 186
+            },
+            "status": "activated"
+          },
+          {
+            "target": "inbox-close",
+            "slot": "y+",
+            "from": "inbox",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 67.33333333333333,
+              "height": 48
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 50,
+              "y": 230
+            },
+            "status": "activated"
+          }
+        ],
+        "controls/identity": [
+          {
+            "target": "browser-identity",
+            "slot": "x-",
+            "from": "controls",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 271,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 297
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "browser-identity",
+            "slot": "x+",
+            "from": "controls",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 271,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 297
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "browser-identity",
+            "slot": "y-",
+            "from": "controls",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 271,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 275
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          },
+          {
+            "target": "browser-identity",
+            "slot": "y+",
+            "from": "controls",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 271,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 319
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          }
+        ],
+        "identity/close-to-browser": [
+          {
+            "target": "identity-close",
+            "slot": "x-",
+            "from": "identity",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 210
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "x+",
+            "from": "identity",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 210
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "y-",
+            "from": "identity",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 188
+            },
+            "status": "activated"
+          },
+          {
+            "target": "identity-close",
+            "slot": "y+",
+            "from": "identity",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 184,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 232
+            },
+            "status": "activated"
+          }
+        ],
+        "controls/managed-agents": [
+          {
+            "target": "browser-agents",
+            "slot": "x-",
+            "from": "controls",
+            "expected": "agents",
+            "dispatch": true,
+            "observed": "agents",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 219,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 179,
+              "y": 245
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-agents",
+            "slot": "x+",
+            "from": "controls",
+            "expected": "agents",
+            "dispatch": true,
+            "observed": "agents",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 219,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 223,
+              "y": 245
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-agents",
+            "slot": "y-",
+            "from": "controls",
+            "expected": "agents",
+            "dispatch": true,
+            "observed": "agents",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 219,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 223
+            },
+            "status": "activated"
+          },
+          {
+            "target": "browser-agents",
+            "slot": "y+",
+            "from": "controls",
+            "expected": "agents",
+            "dispatch": true,
+            "observed": "agents",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 219,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 267
+            },
+            "status": "activated"
+          }
+        ],
+        "agents/return-to-browser": [
+          {
+            "target": "agents-return",
+            "slot": "x-",
+            "from": "agents",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 20,
+              "y": 66,
+              "width": 36,
+              "height": 36
+            },
+            "axAtLeast44By44": false,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 21,
+              "y": 84
+            },
+            "status": "activated"
+          },
+          {
+            "target": "agents-return",
+            "slot": "x+",
+            "from": "agents",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 20,
+              "y": 66,
+              "width": 36,
+              "height": 36
+            },
+            "axAtLeast44By44": false,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 55,
+              "y": 84
+            },
+            "status": "activated"
+          },
+          {
+            "target": "agents-return",
+            "slot": "y-",
+            "from": "agents",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 20,
+              "y": 66,
+              "width": 36,
+              "height": 36
+            },
+            "axAtLeast44By44": false,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 38,
+              "y": 67
+            },
+            "status": "activated"
+          },
+          {
+            "target": "agents-return",
+            "slot": "y+",
+            "from": "agents",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 20,
+              "y": 66,
+              "width": 36,
+              "height": 36
+            },
+            "axAtLeast44By44": false,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 38,
+              "y": 101
+            },
+            "status": "activated"
+          }
+        ],
+        "dock/tabs": [
+          {
+            "target": "trail-tabs",
+            "slot": "x-",
+            "from": "browser",
+            "expected": "tabs",
+            "dispatch": true,
+            "observed": "tabs",
+            "visibleAXRectPt": {
+              "x": 323.6666666666667,
+              "y": 796,
+              "width": 51.666666666666686,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 327,
+              "y": 818
+            },
+            "guestDefaultTabSelected": true,
+            "status": "activated"
+          },
+          {
+            "target": "trail-tabs",
+            "slot": "x+",
+            "from": "browser",
+            "expected": "tabs",
+            "dispatch": true,
+            "observed": "tabs",
+            "visibleAXRectPt": {
+              "x": 323.6666666666667,
+              "y": 796,
+              "width": 51.666666666666686,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 371,
+              "y": 818
+            },
+            "guestDefaultTabSelected": true,
+            "status": "activated"
+          },
+          {
+            "target": "trail-tabs",
+            "slot": "y-",
+            "from": "browser",
+            "expected": "tabs",
+            "dispatch": true,
+            "observed": "tabs",
+            "visibleAXRectPt": {
+              "x": 323.6666666666667,
+              "y": 796,
+              "width": 51.666666666666686,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 349,
+              "y": 797
+            },
+            "guestDefaultTabSelected": true,
+            "status": "activated"
+          },
+          {
+            "target": "trail-tabs",
+            "slot": "y+",
+            "from": "browser",
+            "expected": "tabs",
+            "dispatch": true,
+            "observed": "tabs",
+            "visibleAXRectPt": {
+              "x": 323.6666666666667,
+              "y": 796,
+              "width": 51.666666666666686,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 349,
+              "y": 839
+            },
+            "guestDefaultTabSelected": true,
+            "status": "activated"
+          }
+        ],
+        "dock/back-disabled": [
+          {
+            "target": "trail-back",
+            "slot": "x-",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 26.66666666666667,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 27,
+              "y": 818
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-back",
+            "slot": "x+",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 26.66666666666667,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 70,
+              "y": 818
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-back",
+            "slot": "y-",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 26.66666666666667,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 48,
+              "y": 797
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-back",
+            "slot": "y+",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 26.66666666666667,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 48,
+              "y": 839
+            },
+            "status": "disabled-confirmed"
+          }
+        ],
+        "dock/forward-disabled": [
+          {
+            "target": "trail-forward",
+            "slot": "x-",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 123.66666666666669,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 124,
+              "y": 818
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-forward",
+            "slot": "x+",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 123.66666666666669,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 167,
+              "y": 818
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-forward",
+            "slot": "y-",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 123.66666666666669,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 145,
+              "y": 797
+            },
+            "status": "disabled-confirmed"
+          },
+          {
+            "target": "trail-forward",
+            "slot": "y+",
+            "from": "browser",
+            "expected": "browser",
+            "dispatch": true,
+            "observed": "browser",
+            "visibleAXRectPt": {
+              "x": 123.66666666666669,
+              "y": 796,
+              "width": 44,
+              "height": 44
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": false,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 145,
+              "y": 839
+            },
+            "status": "disabled-confirmed"
+          }
+        ],
+        "identity/managed-agents": [
+          {
+            "target": "me-agents",
+            "slot": "center",
+            "from": "identity",
+            "expected": "agents",
+            "dispatch": true,
+            "observed": "agents",
+            "visibleAXRectPt": {
+              "x": 16,
+              "y": 622.3333333333333,
+              "width": 370,
+              "height": 52
+            },
+            "axAtLeast44By44": true,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 201,
+              "y": 648
+            },
+            "status": "activated"
+          }
+        ],
+        "agents/return-to-identity": [
+          {
+            "target": "agents-return",
+            "slot": "center",
+            "from": "agents",
+            "expected": "identity",
+            "dispatch": true,
+            "observed": "identity",
+            "visibleAXRectPt": {
+              "x": 20,
+              "y": 82,
+              "width": 36,
+              "height": 36
+            },
+            "axAtLeast44By44": false,
+            "axEnabled": true,
+            "matchedBy": "id",
+            "tapPt": {
+              "x": 38,
+              "y": 100
+            },
+            "guestIdentityEmpty": true,
+            "status": "activated"
+          }
+        ]
+      },
+      "journeyErrors": [],
+      "readback": {
+        "appearance": "light",
+        "dynamicType": "large"
+      },
+      "summary": {
+        "agents/return-to-browser": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 34,
+              "activatedSpanAtLeast44Pt": false
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 34,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "agents/return-to-identity": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": false,
+              "sampleSpanPt": null,
+              "activatedSpanAtLeast44Pt": false
+            },
+            "y": {
+              "comparableFrame": false,
+              "sampleSpanPt": null,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "controls/identity": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "controls/inbox": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "controls/managed-agents": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "dock/address": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 42,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "dock/back-disabled": {
+          "status": "disabled-confirmed",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 43,
+              "activatedSpanAtLeast44Pt": false
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 42,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "dock/forward-disabled": {
+          "status": "disabled-confirmed",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 43,
+              "activatedSpanAtLeast44Pt": false
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 42,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "dock/tabs": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 42,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "identity/close-to-browser": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "identity/close-to-inbox": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "identity/managed-agents": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": false,
+              "sampleSpanPt": null,
+              "activatedSpanAtLeast44Pt": false
+            },
+            "y": {
+              "comparableFrame": false,
+              "sampleSpanPt": null,
+              "activatedSpanAtLeast44Pt": false
+            }
+          }
+        },
+        "inbox/close-to-browser": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        },
+        "inbox/open-identity": {
+          "status": "activated-at-all-sampled-points",
+          "axes": {
+            "x": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            },
+            "y": {
+              "comparableFrame": true,
+              "sampleSpanPt": 44,
+              "activatedSpanAtLeast44Pt": true
+            }
+          }
+        }
+      },
+      "completed": true,
+      "requiredActive44PtBothAxes": false
+    }
+  },
+  "cleanup": {
+    "appearanceRestored": "verified",
+    "dynamicTypeRestored": "verified",
+    "guestBrowserRestored": "verified",
+    "finalPreferenceReadback": "verified",
+    "finalAppAndDriverSessionClosed": "verified"
+  },
+  "errors": [],
+  "initialPrefs": {
+    "appearance": "light",
+    "dynamicType": "large"
+  },
+  "finalPrefs": {
+    "appearance": "light",
+    "dynamicType": "large"
+  },
+  "ok": true
+}
