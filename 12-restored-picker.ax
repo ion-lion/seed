@@ -1,0 +1,37 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 31 visible nodes
+@e1 [application] "Seed"
+  @e2 [other] "Toolbar"
+    @e3 [other] "Done"
+      @e4 [other] "Done"
+        @e5 [navigation-bar] "Done"
+          @e6 [button] "Done"
+          @e7 [text] "Browser tabs"
+        @e8 [other] "New tab"
+          @e9 [collection] "New tab"
+            @e10 [cell] "New tab"
+              @e11 [other] "New tab"
+                @e12 [text] "New tab"
+            @e13 [cell] "http://127.0.0.1:47762/guest.html?x=a%2Fb#retained"
+              @e14 [other] [same label as parent]
+                @e15 [other] "trail-select-1"
+                  @e16 [button] "trail-select-1"
+                    @e17 [text] [same label as parent]
+                @e18 [other] "Close tab: http://127.0.0.1:47762/guest.html?x=a%2Fb#retained"
+                  @e19 [button] "trail-close-1"
+                    @e20 [text] "Close"
+            @e21 [cell] "Selected · Independent tab"
+              @e22 [other] [same label as parent]
+                @e23 [other] "trail-select-13"
+                  @e24 [button] "trail-select-13"
+                    @e25 [text] [same label as parent]
+                @e26 [other] "Close tab: Independent tab"
+                  @e27 [button] "trail-close-13"
+                    @e28 [text] "Close"
+            @e29 [other] "Vertical scroll bar, 1 page"
+            @e30 [other] "Horizontal scroll bar, 1 page"
+            [content below collection hidden]
+        @e31 [toolbar] "Toolbar"
+
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.

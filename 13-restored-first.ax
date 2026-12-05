@@ -1,0 +1,53 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 47 nodes
+@e1 [application] "Seed"
+  @e2 [scroll-area] [scrollable]
+  @e3 [other] "app"
+    @e4 [other] "exact-navigation-1CE93023-A9F4-4582-B51B-AC78D7B1F135"
+      @e5 [other] "exact-navigation-01224BAF-C423-46B9-99D9-1FBE4FDA727B"
+        @e6 [navigation-bar] "Web page"
+          @e7 [text] "Web page"
+          @e8 [button] "Bookmark" [disabled]
+        @e9 [other] "Web content"
+          @e10 [webview]
+            @e11 [webview]
+              @e12 [webview]
+                @e13 [other] "Redirect destination" [focused]
+                  @e14 [other] "Redirect destination" [focused]
+                    @e15 [text] "Redirect destination" [focused]
+                  @e16 [text] "http://127.0.0.1:47762/guest.html?x=a%2Fb#retained" [focused]
+              @e17 [other] "Vertical scroll bar, 1 page"
+              @e18 [other] "Horizontal scroll bar, 1 page"
+              @e19 [other] "Vertical scroll bar, 1 page"
+              @e20 [other] "Horizontal scroll bar, 1 page"
+        @e21 [text] "Web address: Not secure · http://127.0.0.1:47762"
+        @e22 [other] "Web page actions"
+          @e23 [other] "web-reload"
+            @e24 [button] "Reload"
+              @e25 [text] "Reload"
+        @e26 [button] "Identity: none, read only"
+        @e27 [button] "Address: 127.0.0.1:47762, Web page · not signed"
+        @e28 [button] "Tabs, 2 open"
+        @e29 [other] "Browser navigation"
+          @e30 [other] "Back"
+            @e31 [button] "Back"
+          @e32 [other] "Forward"
+            @e33 [button] "Forward"
+          @e34 [other] "Share"
+            @e35 [button] "Share"
+          @e36 [other] "Ask an agent"
+            @e37 [button] "Ask an agent"
+        @e38 [toolbar] "Toolbar"
+      @e39 [tab-bar] "Tab Bar"
+        @e40 [button] "Read" [selected]
+          @e41 [image] "bookmark"
+        @e42 [button] "Activity"
+          @e43 [image] "notifications"
+        @e44 [button] "Agents"
+          @e45 [image] "sparkle"
+        @e46 [button] "Me"
+          @e47 [image] "account"
+
+Warning: Detected an overly complex or slow accessibility tree. Fell back to the private-ax snapshot backend. It is OK to continue; use --json to inspect snapshotQuality.reason if you need recovery details.
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.

@@ -1,0 +1,56 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 50 visible nodes
+@e1 [application] "Seed"
+  @e2 [scroll-area] [scrollable]
+  @e3 [other] "app"
+    @e4 [other] "exact-navigation-1CE93023-A9F4-4582-B51B-AC78D7B1F135"
+      @e5 [other] "exact-navigation-01224BAF-C423-46B9-99D9-1FBE4FDA727B"
+        @e6 [navigation-bar] "Seed B"
+          @e7 [button] "Bookmark" [disabled]
+          @e8 [button] "Open site"
+          @e9 [button] "Directory"
+          @e10 [button] "Discussion"
+          @e11 [text] "Seed B"
+        @e12 [other] "doc-content"
+          @e13 [scroll-area] [scrollable]
+            @e14 [other] "Page details"
+              @e15 [button] "Page details"
+                @e16 [text] "Page details"
+            @e17 [other] "bookmark-block-0"
+              @e18 [other] "block-0"
+                @e19 [text] "Fixture body: Seed B"
+            @e20 [other] "doc-discussion-slot"
+              @e21 [other] "discussion"
+                @e22 [text] "Discussion"
+                @e23 [text] "No comments yet. Start the conversation."
+                @e24 [link] "Add a comment"
+            @e25 [other] "Vertical scroll bar, 1 page"
+            @e26 [other] "Horizontal scroll bar, 1 page"
+            @e27 [other] "Vertical scroll bar, 1 page"
+            @e28 [other] "Horizontal scroll bar, 1 page"
+            [content below scroll-area hidden]
+        @e29 [button] "Identity: none, read only"
+        @e30 [button] "Address: Seed B, Seed · 127.0.0.1:47761"
+        @e31 [button] "Tabs, 2 open"
+        @e32 [other] "Browser navigation"
+          @e33 [other] "Back"
+            @e34 [button] "Back"
+          @e35 [other] "Forward" [disabled]
+            @e36 [button] "Forward" [disabled]
+          @e37 [other] "Share"
+            @e38 [button] "Share"
+          @e39 [other] "Ask an agent"
+            @e40 [button] "Ask an agent"
+        @e41 [toolbar] "Toolbar"
+      @e42 [tab-bar] "Tab Bar"
+        @e43 [button] "Read" [selected]
+          @e44 [image] "bookmark"
+        @e45 [button] "Activity"
+          @e46 [image] "notifications"
+        @e47 [button] "Agents"
+          @e48 [image] "sparkle"
+        @e49 [button] "Me"
+          @e50 [image] "account"
+
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.

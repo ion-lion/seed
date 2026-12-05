@@ -1,0 +1,95 @@
+{
+  "version": 1,
+  "nextId": 17,
+  "selectedTabId": 13,
+  "tabs": [
+    {
+      "id": 1,
+      "cursor": 1,
+      "entries": [
+        {
+          "id": 2,
+          "requested": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/alpha",
+            "server": "http://127.0.0.1:47761"
+          },
+          "committed": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/alpha",
+            "server": "http://127.0.0.1:47761"
+          },
+          "title": "Seed A",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "anchor": "",
+            "focus": ""
+          }
+        },
+        {
+          "id": 4,
+          "requested": {
+            "kind": "web",
+            "url": "http://127.0.0.1:47761/launch.html",
+            "server": ""
+          },
+          "committed": {
+            "kind": "web",
+            "url": "http://127.0.0.1:47762/guest.html?x=a%2Fb#retained",
+            "server": ""
+          },
+          "title": "",
+          "position": null
+        },
+        {
+          "id": 6,
+          "requested": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/beta",
+            "server": "http://127.0.0.1:47761"
+          },
+          "committed": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/beta",
+            "server": "http://127.0.0.1:47761"
+          },
+          "title": "Seed B",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "anchor": "",
+            "focus": ""
+          }
+        }
+      ]
+    },
+    {
+      "id": 13,
+      "cursor": 0,
+      "entries": [
+        {
+          "id": 14,
+          "requested": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/other",
+            "server": "http://127.0.0.1:47761"
+          },
+          "committed": {
+            "kind": "seed",
+            "url": "http://127.0.0.1:47761/other",
+            "server": "http://127.0.0.1:47761"
+          },
+          "title": "Independent tab",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "anchor": "",
+            "focus": ""
+          }
+        }
+      ]
+    }
+  ],
+  "closedTab": null
+}

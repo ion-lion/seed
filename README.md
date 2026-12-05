@@ -1,0 +1,11 @@
+# #1555 installed shell journey — PASS
+
+[Recording (H.264, 83 seconds)](journey.mp4) · [Timestamped UI assertions](assertions.txt) · [Post-relaunch picker](12-restored-picker.ax) · [Restored first tab](13-restored-first.ax)
+
+Built the supplied `frontend/apps/mobile-exact` archive at `e3981fba37cc755e0c22565fe095166b0bf2e695`. All 175 tracked file/symlink contents matched Git. Bun 1.4.2; pinned Exact `94b8671f70fe2e25b307a40e7fce66dc27c9f802`. Standalone arm64 simulator app, `media.hyper.seed`, iOS 27.0. Built and installed Seed executable SHA-256: `37d7c6d913db9484a42d727fed16ed30191c1216e0888e39d7063a7919ebb538`.
+
+The shell opened two synthetic Seed documents in its native reader, with an ordinary web page between them. The web request to port 47761 received HTTP 302 to `http://127.0.0.1:47762/guest.html?x=a%2Fb#retained`. The native web status and address pill showed the destination origin and unsigned web provenance; guest content displayed `location.href`, including query and fragment. The shell's tab picker and persisted trail also had the complete final URL. Back reached web then A; Forward reached web then B.
+
+The first tab was left on the redirected page. The second tab opened Independent tab; Back reached its own Start and Forward returned to its own document. After simctl terminate and launch, the app showed the second document, both tabs appeared in the picker, and selecting the first restored the redirected web page with Forward to Seed B. [Before terminate](before-terminate.json) and [after launch](after-launch.json) corroborate the distinct cursors. UI assertions used native accessibility snapshots and actual control presses; where the simulator AX service was unavailable the driver used XCTest. Log timestamps start at driver startup, shortly before recording.
+
+Scope: one installed simulator build, no signed-in identity, loopback synthetic Seed API and HTTP web fixtures. Not a physical-device, TestFlight, external TLS, identity, signing, or production-network test. Two preliminary attempts corrected test assumptions: the synthetic registration needed a valid-shaped account UID; on this head Back from the second tab’s first entry leads to that tab’s Start, rather than being disabled. The video is a continuous, scaled 15 fps copy of the complete corrected run, not a splice of those attempts.

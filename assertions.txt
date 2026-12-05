@@ -1,0 +1,46 @@
+   4.6s Press trail-address
+   9.5s Press site-url-open
+  12.4s Opened via sheet http://127.0.0.1:47761/alpha
+  12.9s PASS 01-seed-A Fixture body: Seed A Seed · 127.0.0.1:47761
+  12.9s Press trail-address
+  17.6s Press site-url-browse
+  19.6s HTTP 302 http://127.0.0.1:47761/launch.html -> http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  21.8s Opened via sheet http://127.0.0.1:47761/launch.html
+  22.4s PASS 02-web-redirect Web address: Not secure · http://127.0.0.1:47762 Web page · not signed http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  22.4s Press trail-address
+  27.7s Press site-url-open
+  30.5s Opened via sheet http://127.0.0.1:47761/beta
+  31.1s PASS 03-seed-B Fixture body: Seed B Seed · 127.0.0.1:47761
+  31.1s Press trail-back
+  34.1s PASS 04-back-web Web address: Not secure · http://127.0.0.1:47762 Web page · not signed http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  34.1s Press trail-back
+  36.1s PASS 05-back-A Fixture body: Seed A Seed · 127.0.0.1:47761
+  36.1s Press trail-forward
+  39.2s PASS 06-forward-web Web address: Not secure · http://127.0.0.1:47762 Web page · not signed http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  39.2s Press trail-forward
+  41.2s PASS 07-forward-B Fixture body: Seed B Seed · 127.0.0.1:47761
+  41.2s Press trail-back
+  43.7s PASS 08-park-web Web address: Not secure · http://127.0.0.1:47762 Web page · not signed http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  43.7s Press trail-tabs
+  46.1s Press trail-new
+  51.5s PASS 09-new-tab Tabs, 2 open Search or enter address
+  51.5s Press trail-address
+  60.0s Press site-url-open
+  63.0s Opened via sheet http://127.0.0.1:47761/other
+  63.6s PASS 10-independent Fixture body: Independent tab Seed · 127.0.0.1:47761 disabled Forward
+  63.6s Press trail-back
+  65.6s PASS 10b-second-start Search or enter address Tabs, 2 open disabled Back
+  65.6s Press trail-forward
+  67.7s PASS 10c-second-forward Fixture body: Independent tab Seed · 127.0.0.1:47761
+  67.7s PASS before-terminate separate histories [A, final web, B]@1 and [Independent]@0; tab 2 selected
+  67.8s simctl terminate successful
+  68.7s simctl launch media.hyper.seed: 25506
+  72.2s PASS 11-restored-second Fixture body: Independent tab Seed · 127.0.0.1:47761 disabled Forward
+  72.2s PASS after-launch separate histories [A, final web, B]@1 and [Independent]@0; tab 2 selected
+  72.2s Press trail-tabs
+  75.1s PASS 12-restored-picker Selected · Independent tab http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  75.1s Press trail-select-1
+  81.3s PASS 13-restored-first Web address: Not secure · http://127.0.0.1:47762 Web page · not signed http://127.0.0.1:47762/guest.html?x=a%2Fb#retained
+  81.3s Press trail-forward
+  84.9s PASS 14-restored-forward-B Fixture body: Seed B Seed · 127.0.0.1:47761
+  84.9s JOURNEY PASS

@@ -1,0 +1,67 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 60 visible nodes
+Warning: possible repeated nav subtree detected.
+@e1 [application] "Seed"
+  @e2 [scroll-area] [scrollable]
+  @e3 [other] "app"
+    @e4 [other] "Toolbar"
+      @e5 [other] "Bookmark"
+        @e6 [other] "Bookmark"
+          @e7 [navigation-bar] "Bookmark"
+            @e8 [button] "Bookmark" [disabled]
+            @e9 [button] "Open site"
+            @e10 [button] "Directory"
+            @e11 [button] "Discussion"
+            @e12 [text] "Independent tab"
+          @e13 [other] "Browser navigation"
+            @e14 [other] "Page details"
+              @e15 [other] "Page details"
+                @e16 [scroll-area] "Page details" [scrollable]
+                  @e17 [other] "Page details"
+                    @e18 [button] "Page details"
+                      @e19 [text] "Page details"
+                  @e20 [other] "Fixture body: Independent tab"
+                    @e21 [other] "bookmark-block-0"
+                      @e22 [other] "block-0"
+                        @e23 [other] [same label as parent]
+                          @e24 [text] [same label as parent]
+                  @e25 [other] "Discussion"
+                    @e26 [other] "Discussion"
+                      @e27 [other] "Discussion"
+                        @e28 [other] "Discussion"
+                          @e29 [text] "Discussion"
+                        @e30 [text] "No comments yet. Start the conversation."
+                        @e31 [link] "Add a comment"
+                  @e32 [other] "Vertical scroll bar, 1 page"
+                  @e33 [other] "Horizontal scroll bar, 1 page"
+                  [content below scroll-area hidden]
+              @e34 [other] "Identity: none, read only"
+                @e35 [other] [same label as parent]
+                  @e36 [button] "trail-identity"
+                  @e37 [button] "Address: Independent tab, Seed · 127.0.0.1:47761"
+                  @e38 [button] "Tabs, 2 open"
+                @e39 [other] "Browser navigation"
+                  @e40 [other] "Back"
+                    @e41 [button] "Back"
+                  @e42 [other] "Forward" [disabled]
+                    @e43 [button] "Forward" [disabled]
+                  @e44 [other] "Share"
+                    @e45 [button] "Share"
+                  @e46 [other] "Ask an agent"
+                    @e47 [button] "Ask an agent"
+          @e48 [toolbar] "Toolbar"
+      @e49 [other] "Tab Bar"
+        @e50 [other] "Tab Bar"
+          @e51 [tab-bar] "Tab Bar"
+            @e52 [other] "Read"
+              @e53 [button] "Read" [selected]
+                @e54 [image] "bookmark"
+              @e55 [button] "Activity"
+                @e56 [image] "notifications"
+              @e57 [button] "Agents"
+                @e58 [image] "sparkle"
+              @e59 [button] "Me"
+                @e60 [image] "account"
+
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.

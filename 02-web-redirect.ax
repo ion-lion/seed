@@ -1,0 +1,60 @@
+Page: media.hyper.seed
+App: media.hyper.seed
+Snapshot: 54 nodes
+Warning: possible repeated nav subtree detected.
+@e1 [application] "Seed"
+  @e2 [scroll-area] [scrollable]
+  @e3 [other] "app"
+    @e4 [other] "Toolbar"
+      @e5 [other] "Web page"
+        @e6 [other] "Web page"
+          @e7 [navigation-bar] "Web page"
+            @e8 [text] "Web page"
+            @e9 [button] "Bookmark" [disabled]
+          @e10 [other] "Web content"
+            @e11 [other] "Web content"
+              @e12 [webview] "Vertical scroll bar, 1 page"
+                @e13 [webview] "Redirect destination"
+                  @e14 [other] "Redirect destination"
+                    @e15 [other] "Redirect destination"
+                      @e16 [other] "Redirect destination" [focused]
+                        @e17 [text] "Redirect destination" [focused]
+                      @e18 [other] "http://127.0.0.1:47762/guest.html?x=a%2Fb#retained" [focused]
+                        @e19 [text] "http://127.0.0.1:47762/guest.html?x=a%2Fb#retained" [focused]
+                @e20 [other] "0%"
+                @e21 [other] "Horizontal scroll bar, 1 page"
+            @e22 [other] "Web address: Not secure · http://127.0.0.1:47762"
+              @e23 [text] "Not secure · http://127.0.0.1:47762"
+              @e24 [other] "Web page actions"
+                @e25 [other] "Reload"
+                  @e26 [button] "Reload"
+                    @e27 [text] "Reload"
+            @e28 [other] "Identity: none, read only"
+              @e29 [other] [same label as parent]
+                @e30 [button] "trail-identity"
+                @e31 [button] "Address: 127.0.0.1:47762, Web page · not signed"
+                @e32 [button] "Tabs, 1 open"
+              @e33 [other] "Browser navigation"
+                @e34 [other] "Back"
+                  @e35 [button] "Back"
+                @e36 [other] "Forward" [disabled]
+                  @e37 [button] "Forward" [disabled]
+                @e38 [other] "Share"
+                  @e39 [button] "Share"
+                @e40 [other] "Ask an agent"
+                  @e41 [button] "Ask an agent"
+          @e42 [toolbar] "Toolbar"
+      @e43 [other] "Tab Bar"
+        @e44 [other] "Tab Bar"
+          @e45 [tab-bar] "Tab Bar"
+            @e46 [other] "Read"
+              @e47 [button] "Read" [selected]
+                @e48 [image] "bookmark"
+              @e49 [button] "Activity"
+                @e50 [image] "notifications"
+              @e51 [button] "Agents"
+                @e52 [image] "sparkle"
+              @e53 [button] "Me"
+                @e54 [image] "account"
+
+Warning: Simulator AX snapshot unavailable (circuit-disabled); used XCTest for this app generation.
