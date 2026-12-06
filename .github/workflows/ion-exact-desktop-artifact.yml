@@ -1,9 +1,7 @@
 name: Ion exact-source Linux desktop artifact
 
 on:
-  push:
-    branches:
-      - ion/exact-desktop-artifact
+  workflow_dispatch:
 
 permissions:
   contents: read
