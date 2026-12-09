@@ -20,6 +20,8 @@ import (
 	"github.com/ipfs/go-cid"
 	format "github.com/ipfs/go-ipld-format"
 	"github.com/multiformats/go-multicodec"
+	"google.golang.org/grpc/codes"
+	"google.golang.org/grpc/status"
 )
 
 // Put adds a block to the blockstore. It's PutMany with a single block, so a
@@ -61,6 +63,10 @@ func mayBeCapability(codec multicodec.Code, data []byte) bool {
 // Blocks are processed in batches to avoid holding the SQLite write lock
 // for too long, which would block other writers (e.g. document publish).
 func (idx *Index) PutMany(ctx context.Context, blks []blocks.Block) error {
+	return idx.putMany(ctx, blks, nil)
+}
+
+func (idx *Index) putMany(ctx context.Context, blks []blocks.Block, claim *newDocumentClaim) error {
 	// Chunk size caps how long a single write transaction holds the RESERVED
 	// SQLite lock, and amortizes the per-tx overhead (BEGIN/COMMIT, WriteConn
 	// acquire, and the coalesced visibility-propagation pass) across more blobs.
@@ -117,6 +123,16 @@ func (idx *Index) PutMany(ctx context.Context, blks []blocks.Block) error {
 			opts.Kinds = &kinds
 		}
 		err = sqlitex.WithTx(conn, func() error {
+			if claim != nil {
+				occupied, exact, err := claim.state(conn)
+				if err != nil || exact {
+					return err // Exact signed replay is a no-op, even after a later edit.
+				}
+				if occupied {
+					return status.Error(codes.AlreadyExists, "document address is already occupied")
+				}
+			}
+
 			// Capabilities go first, so the batch's authority is in place
 			// before other blobs are authorized against it.
 			// Capabilities depend on no other blob, and the rest keep their order.
@@ -171,6 +187,22 @@ func (idx *Index) PutMany(ctx context.Context, blks []blocks.Block) error {
 
 				if err := wc.flush(opts, conn, idx.bs, idx.log, &hookIDs); err != nil {
 					return err
+				}
+			}
+
+			if claim != nil {
+				occupied, exact, err := claim.state(conn)
+				if err != nil {
+					return err
+				}
+				// The normal indexer can stash an unauthorized or incomplete Ref
+				// without returning an error. A create must not acknowledge that.
+				if !exact {
+					return status.Error(codes.FailedPrecondition, "signed document Ref was not indexed")
+				}
+				// The incoming change might also have unstashed a competing Ref.
+				if occupied {
+					return status.Error(codes.AlreadyExists, "document address is already occupied")
 				}
 			}
 

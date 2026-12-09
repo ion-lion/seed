@@ -841,6 +841,10 @@ type fakeBlobIndex struct {
 	putManyCalls int
 }
 
+func (f *fakeBlobIndex) PutNewDocument(ctx context.Context, blks []blocks.Block) error {
+	return f.PutMany(ctx, blks)
+}
+
 func (f *fakeBlobIndex) PutMany(context.Context, []blocks.Block) error {
 	f.mu.Lock()
 	defer f.mu.Unlock()

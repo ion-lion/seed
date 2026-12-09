@@ -55,6 +55,7 @@ type Blockstore interface {
 
 type blobIndex interface {
 	PutMany(context.Context, []blocks.Block) error
+	PutNewDocument(context.Context, []blocks.Block) error
 	Reindex(context.Context) error
 	ReindexInfo() blob.ReindexInfo
 }
@@ -988,12 +989,27 @@ func (srv *Server) ForceReindex(context.Context, *daemon.ForceReindexRequest) (*
 
 // StoreBlobs implements the corresponding gRPC method.
 func (srv *Server) StoreBlobs(ctx context.Context, in *daemon.StoreBlobsRequest) (*daemon.StoreBlobsResponse, error) {
+	return srv.storeBlobs(ctx, in, srv.blocks.PutMany)
+}
+
+// StoreNewDocument implements the corresponding gRPC method.
+func (srv *Server) StoreNewDocument(ctx context.Context, in *daemon.StoreBlobsRequest) (*daemon.StoreBlobsResponse, error) {
+	if len(in.GetBlobs()) != 2 {
+		return nil, status.Error(codes.InvalidArgument, "expected one genesis Change and one Ref")
+	}
+	return srv.storeBlobs(ctx, in, srv.blocks.PutNewDocument)
+}
+
+func (srv *Server) storeBlobs(ctx context.Context, in *daemon.StoreBlobsRequest, put func(context.Context, []blocks.Block) error) (*daemon.StoreBlobsResponse, error) {
 	if srv.blocks.ReindexInfo().State == blob.ReindexStateInProgress {
 		return nil, status.Error(codes.Unavailable, "server is reindexing blobs; retry later")
 	}
 
 	blks := make([]blocks.Block, len(in.Blobs))
 	for i, b := range in.Blobs {
+		if b == nil {
+			return nil, status.Errorf(codes.InvalidArgument, "missing blob at index %d", i)
+		}
 		if b.Cid != "" {
 			c, err := cid.Decode(b.Cid)
 			if err != nil {
@@ -1023,8 +1039,11 @@ func (srv *Server) StoreBlobs(ctx context.Context, in *daemon.StoreBlobsRequest)
 		tracker.Finish(nil)
 	}()
 
-	if err := srv.blocks.PutMany(ctx, blks); err != nil {
+	if err := put(ctx, blks); err != nil {
 		tracker.Finish(err)
+		if _, ok := status.FromError(err); ok {
+			return nil, err
+		}
 		return nil, status.Errorf(codes.Internal, "failed to store blocks: %v", err)
 	}
 
