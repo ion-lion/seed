@@ -65,6 +65,7 @@ func TestStoreDocumentOverwrite(t *testing.T) {
 		t.Helper()
 
 		change, ts := genesis, at
+
 		if title != "" {
 			var err error
 

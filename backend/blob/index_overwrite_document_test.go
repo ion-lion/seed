@@ -1,6 +1,8 @@
 package blob
 
 import (
+	"cmp"
+	"slices"
 	"testing"
 	"time"
 
@@ -33,13 +35,17 @@ func TestPutDocumentOverwrite(t *testing.T) {
 	seedRef := must.Do2(NewRef(alice, generation, seed.CID, alice.Principal(), path, []cid.Cid{seed.CID}, at, VisibilityPublic))
 	require.NoError(t, idx.PutNewDocument(ctx, []blocks.Block{seed, seedRef}))
 
-	attempt := func(signer *core.KeyPair, title string, depth int, deps ...cid.Cid) []blocks.Block {
+	attemptAt := func(signer *core.KeyPair, path, title string, depth int, deps ...cid.Cid) []blocks.Block {
+		slices.SortFunc(deps, func(a, b cid.Cid) int { return cmp.Compare(a.KeyString(), b.KeyString()) })
 		stamp := at.Add(time.Duration(depth) * time.Second)
 		change := must.Do2(NewChange(signer, seed.CID, deps, depth, ChangeBody{
 			Ops: []OpMap{must.Do2(NewOpSetKey("title", title))},
 		}, stamp))
 		ref := must.Do2(NewRef(signer, generation, seed.CID, alice.Principal(), path, []cid.Cid{change.CID}, stamp, VisibilityPublic))
 		return []blocks.Block{change, ref}
+	}
+	attempt := func(signer *core.KeyPair, title string, depth int, deps ...cid.Cid) []blocks.Block {
+		return attemptAt(signer, path, title, depth, deps...)
 	}
 	assertHead := func(t *testing.T, head cid.Cid) {
 		t.Helper()
@@ -100,6 +106,7 @@ func TestPutDocumentOverwrite(t *testing.T) {
 		}
 
 		close(start)
+
 		winner, loser := <-done, <-done
 		if winner.err != nil {
 			winner, loser = loser, winner
@@ -129,24 +136,32 @@ func TestPutDocumentOverwrite(t *testing.T) {
 		require.Equal(t, codes.InvalidArgument, status.Code(err), "%v", err)
 	})
 	t.Run("joins all preview heads without discarding history", func(t *testing.T) {
-		state, err := idx.ResolveLatest(ctx, iri)
-		require.NoError(t, err)
-		base := state.Heads[0]
-		branches := [][]blocks.Block{attempt(alice, "Branch one", 3, base), attempt(alice, "Branch two", 3, base)}
+		const joinPath = "/join"
+
+		joinIRI := must.Do2(NewIRI(alice.Principal(), joinPath))
+		ref := must.Do2(NewRef(alice, generation, seed.CID, alice.Principal(), joinPath, []cid.Cid{seed.CID}, at, VisibilityPublic))
+		require.NoError(t, idx.PutNewDocument(ctx, []blocks.Block{seed, ref}))
+
+		branches := [][]blocks.Block{
+			attemptAt(alice, joinPath, "Branch one", 1, seed.CID),
+			attemptAt(alice, joinPath, "Branch two", 1, seed.CID),
+		}
 		for _, branch := range branches {
 			require.NoError(t, idx.PlaceLocal(ctx, branch...))
 		}
 
 		left, right := branches[0][0].Cid(), branches[1][0].Cid()
-		partial := attempt(alice, "Partial preview", 4, left)
-		err = idx.PutDocumentOverwrite(ctx, NewVersion(left), partial)
+		partial := attemptAt(alice, joinPath, "Partial preview", 2, left)
+		err := idx.PutDocumentOverwrite(ctx, NewVersion(left), partial)
 		require.Equal(t, codes.Aborted, status.Code(err), "%v", err)
 		assertAbsent(t, partial)
 
-		all := attempt(alice, "Combined", 4, left, right)
+		all := attemptAt(alice, joinPath, "Combined", 2, left, right)
 		require.NoError(t, idx.PutDocumentOverwrite(ctx, NewVersion(left, right), all))
-		assertHead(t, all[0].Cid())
-		old, err := idx.ResolveVersion(ctx, iri, []cid.Cid{left, right})
+		latest, err := idx.ResolveLatest(ctx, joinIRI)
+		require.NoError(t, err)
+		require.Equal(t, []cid.Cid{all[0].Cid()}, latest.Heads)
+		old, err := idx.ResolveVersion(ctx, joinIRI, []cid.Cid{left, right})
 		require.NoError(t, err)
 		require.ElementsMatch(t, []cid.Cid{left, right}, old.Heads)
 	})

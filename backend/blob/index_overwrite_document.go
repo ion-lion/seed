@@ -21,6 +21,7 @@ func (idx *Index) PutDocumentOverwrite(ctx context.Context, expected Version, bl
 	}
 
 	var change Change
+
 	if err := cbornode.DecodeInto(blks[0].RawData(), &change); err != nil ||
 		!change.Genesis.Defined() || change.Depth <= 0 || len(change.Deps) == 0 {
 		return status.Error(codes.InvalidArgument, "expected a non-genesis Change with history")
