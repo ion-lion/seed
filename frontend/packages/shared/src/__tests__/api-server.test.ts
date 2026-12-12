@@ -102,6 +102,26 @@ describe('handleApiAction', () => {
     expect(storeBlobs).not.toHaveBeenCalled()
   })
 
+  it('forwards the expected version and signed bytes only to StoreDocumentOverwrite', async () => {
+    const storeBlobs = vi.fn()
+    const storeDocumentOverwrite = vi.fn().mockResolvedValue({cids: ['bafynew']})
+    const grpcClient = {daemon: {storeBlobs, storeDocumentOverwrite}} as any
+    const input = {expectedVersion: 'bafyold', blobs: [{cid: 'bafynew', data: new Uint8Array([1])}]}
+
+    const send = (value: object) => handleApiAction('PublishDocumentOverwrite', cborEncode(value), grpcClient, vi.fn())
+    expect((await send({blobs: input.blobs})).status).toBe(400)
+    expect((await send({...input, area: 'public'})).status).toBe(400)
+    expect(storeDocumentOverwrite).not.toHaveBeenCalled()
+    expect((await send(input)).status).toBe(200)
+    expect(storeDocumentOverwrite).toHaveBeenCalledExactlyOnceWith(input)
+
+    storeDocumentOverwrite.mockRejectedValueOnce(new ConnectError('stale preview', Code.Aborted))
+    expect((await send(input)).status).toBe(409)
+    delete grpcClient.daemon.storeDocumentOverwrite
+    expect((await send(input)).status).toBe(501)
+    expect(storeBlobs).not.toHaveBeenCalled()
+  })
+
   it('returns 400 for invalid PublishBlobs input payload', async () => {
     const storeBlobs = vi.fn().mockResolvedValue({cids: ['ignored']})
     const grpcClient = {

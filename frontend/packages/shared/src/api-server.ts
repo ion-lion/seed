@@ -102,7 +102,10 @@ function applyJSONSchemaOverrides(jsonSchema: any, key: string, definitionName: 
   }
 
   // JSON Schema cannot infer the binary shape from z.custom refinements.
-  if ((key === 'PublishBlobs' || key === 'PublishNewDocument') && direction === 'input') {
+  if (
+    (key === 'PublishBlobs' || key === 'PublishNewDocument' || key === 'PublishDocumentOverwrite') &&
+    direction === 'input'
+  ) {
     const blobProperties = rootDefinition.properties?.blobs?.items?.properties
     if (blobProperties) {
       blobProperties.data = binaryJSONSchema()
@@ -292,13 +295,16 @@ export async function handleApiAction(
     const validatedOutput = requestSchema.shape.output.parse(output)
     return {status: 200, body: JSON.stringify(serializeSuperJSON(validatedOutput)), headers: CORS_HEADERS}
   } catch (error) {
-    // Only the create-only action gets these statuses. Other API actions retain
-    // their existing error semantics; the caller can distinguish a taken path
-    // from an older daemon that has no create-only RPC.
-    if (key === 'PublishNewDocument' && error instanceof ConnectError) {
-      if (error.code === Code.AlreadyExists || error.code === Code.Unimplemented) {
+    // The signed conditional writes distinguish a conflict from unsupported.
+    if (error instanceof ConnectError) {
+      const conflict =
+        (key === 'PublishNewDocument' && error.code === Code.AlreadyExists) ||
+        (key === 'PublishDocumentOverwrite' && error.code === Code.Aborted)
+      const unsupported =
+        (key === 'PublishNewDocument' || key === 'PublishDocumentOverwrite') && error.code === Code.Unimplemented
+      if (conflict || unsupported) {
         return {
-          status: error.code === Code.AlreadyExists ? 409 : 501,
+          status: conflict ? 409 : 501,
           body: JSON.stringify({error: error.message}),
           headers: CORS_HEADERS,
         }

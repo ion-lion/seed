@@ -55,6 +55,7 @@ type Blockstore interface {
 
 type blobIndex interface {
 	PutNewDocument(context.Context, []blocks.Block) error
+	PutDocumentOverwrite(context.Context, blob.Version, []blocks.Block) error
 	Place(context.Context, blob.Send, []blocks.Block) error
 	HeldFiles(context.Context, []cid.Cid) ([]blocks.Block, error)
 	CheckLocalRefs(context.Context, []blocks.Block) error
@@ -1078,13 +1079,29 @@ func (srv *Server) StoreNewDocument(ctx context.Context, in *daemon.StoreBlobsRe
 		return nil, status.Error(codes.InvalidArgument, "expected one genesis Change and one public Ref, without a placement override")
 	}
 
+	return srv.storeSignedDocumentPair(ctx, in.Blobs, srv.blocks.PutNewDocument)
+}
+
+// StoreDocumentOverwrite conditionally publishes a signed update.
+func (srv *Server) StoreDocumentOverwrite(ctx context.Context, in *daemon.StoreDocumentOverwriteRequest) (*daemon.StoreBlobsResponse, error) {
+	if in.GetExpectedVersion() == "" || len(in.GetBlobs()) != 2 {
+		return nil, status.Error(codes.InvalidArgument, "expected a version, one Change and one Ref")
+	}
+
+	return srv.storeSignedDocumentPair(ctx, in.Blobs, func(ctx context.Context, blks []blocks.Block) error {
+		return srv.blocks.PutDocumentOverwrite(ctx, blob.Version(in.ExpectedVersion), blks)
+	})
+}
+
+func (srv *Server) storeSignedDocumentPair(ctx context.Context, pair []*daemon.Blob, put func(context.Context, []blocks.Block) error) (*daemon.StoreBlobsResponse, error) {
 	if srv.blocks.ReindexInfo().State == blob.ReindexStateInProgress {
 		return nil, status.Error(codes.Unavailable, "server is reindexing blobs; retry later")
 	}
 
 	blks := make([]blocks.Block, 0, 2)
 	cids := make([]string, 0, 2)
-	for i, b := range in.Blobs {
+
+	for i, b := range pair {
 		if len(b.GetData()) == 0 {
 			return nil, status.Errorf(codes.InvalidArgument, "missing inline blob data at index %d", i)
 		}
@@ -1098,12 +1115,12 @@ func (srv *Server) StoreNewDocument(ctx context.Context, in *daemon.StoreBlobsRe
 		cids = append(cids, blk.Cid().String())
 	}
 
-	if err := srv.blocks.PutNewDocument(ctx, blks); err != nil {
+	if err := put(ctx, blks); err != nil {
 		if _, ok := status.FromError(err); ok {
 			return nil, err
 		}
 
-		return nil, status.Errorf(codes.Internal, "failed to create document: %v", err)
+		return nil, status.Errorf(codes.Internal, "failed to publish document: %v", err)
 	}
 
 	return &daemon.StoreBlobsResponse{Cids: cids}, nil

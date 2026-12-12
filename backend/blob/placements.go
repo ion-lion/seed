@@ -175,7 +175,7 @@ func (idx *Index) Place(ctx context.Context, send Send, blks []blocks.Block) err
 	return idx.place(ctx, send, blks, nil)
 }
 
-func (idx *Index) place(ctx context.Context, send Send, blks []blocks.Block, claim *newDocumentClaim) error {
+func (idx *Index) place(ctx context.Context, send Send, blks []blocks.Block, claim documentWriteClaim) error {
 	if len(send.Area.Space) == 0 || send.Area.Kind == "" {
 		return fmt.Errorf("a send must name an area")
 	}
@@ -265,7 +265,7 @@ func LocalArea(blks ...blocks.Block) (Area, error) {
 type sendState struct {
 	send  Send
 	rules []claimRule
-	claim *newDocumentClaim
+	claim documentWriteClaim
 }
 
 // placeBlob records that blobID sits in the area, and reports whether that's

@@ -2386,6 +2386,15 @@ export const HMPublishNewDocumentRequestSchema = z.object({
 })
 export type HMPublishNewDocumentRequest = z.infer<typeof HMPublishNewDocumentRequestSchema>
 
+export const HMPublishDocumentOverwriteRequestSchema = z.object({
+  key: z.literal('PublishDocumentOverwrite'),
+  input: HMPublishBlobsInputSchema.pick({blobs: true})
+    .extend({expectedVersion: z.string().min(1)})
+    .strict(),
+  output: HMPublishBlobsOutputSchema,
+})
+export type HMPublishDocumentOverwriteRequest = z.infer<typeof HMPublishDocumentOverwriteRequestSchema>
+
 // PrepareDocumentChange - call gRPC PrepareChange, returns unsigned CBOR bytes for client signing
 
 // Callers sometimes hand us protobuf-es message instances (a Block built with
@@ -2604,6 +2613,7 @@ export type HMGetRequest = z.infer<typeof HMGetRequestSchema>
 export const HMActionSchema = z.discriminatedUnion('key', [
   HMPublishBlobsRequestSchema,
   HMPublishNewDocumentRequestSchema,
+  HMPublishDocumentOverwriteRequestSchema,
   HMPrepareDocumentChangeRequestSchema,
   HMQueryDocumentsRequestSchema,
   HMListDocumentAttributeNamesRequestSchema,
@@ -2647,6 +2657,7 @@ export const HMRequestSchema = z.discriminatedUnion('key', [
   HMDiscoveryStatusRequestSchema,
   HMPublishBlobsRequestSchema,
   HMPublishNewDocumentRequestSchema,
+  HMPublishDocumentOverwriteRequestSchema,
   HMPrepareDocumentChangeRequestSchema,
 ])
 

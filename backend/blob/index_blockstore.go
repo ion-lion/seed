@@ -19,8 +19,6 @@ import (
 	"github.com/ipfs/go-cid"
 	format "github.com/ipfs/go-ipld-format"
 	"github.com/multiformats/go-multicodec"
-	"google.golang.org/grpc/codes"
-	"google.golang.org/grpc/status"
 )
 
 // Put adds a block to the blockstore. It's PutMany with a single block, so a
@@ -83,7 +81,7 @@ func (idx *Index) putMany(ctx context.Context, blks []blocks.Block, send *sendSt
 	// device-link, push) pass only a handful of blobs, so they're unaffected.
 	const batchSize = 100
 
-	var claim *newDocumentClaim
+	var claim documentWriteClaim
 
 	if send != nil {
 		claim = send.claim
@@ -139,13 +137,9 @@ func (idx *Index) putMany(ctx context.Context, blks []blocks.Block, send *sendSt
 		}
 		err = sqlitex.WithTx(conn, func() error {
 			if claim != nil {
-				occupied, exact, err := claim.state(conn)
-				if err != nil || exact {
-					return err // Exact signed replay is a no-op, even after a later edit.
-				}
-
-				if occupied {
-					return status.Error(codes.AlreadyExists, "document address is already occupied")
+				replay, err := claim.beforeWrite(conn)
+				if err != nil || replay {
+					return err
 				}
 			}
 
@@ -262,21 +256,7 @@ func (idx *Index) putMany(ctx context.Context, blks []blocks.Block, send *sendSt
 			}
 
 			if claim != nil {
-				occupied, exact, err := claim.state(conn)
-				if err != nil {
-					return err
-				}
-
-				// The normal indexer can stash an unauthorized or incomplete Ref
-				// without returning an error. A create must not acknowledge that.
-				if !exact {
-					return status.Error(codes.FailedPrecondition, "signed document Ref was not indexed")
-				}
-
-				// The incoming change might also have unstashed a competing Ref.
-				if occupied {
-					return status.Error(codes.AlreadyExists, "document address is already occupied")
-				}
+				return claim.afterWrite(conn)
 			}
 
 			return nil

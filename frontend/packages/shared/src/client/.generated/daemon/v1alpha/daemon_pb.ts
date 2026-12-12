@@ -1748,6 +1748,55 @@ export class StoreBlobsRequest extends Message<StoreBlobsRequest> {
 }
 
 /**
+ * Request to replace a document at the version shown in the import preview.
+ *
+ * @generated from message com.seed.daemon.v1alpha.StoreDocumentOverwriteRequest
+ */
+export class StoreDocumentOverwriteRequest extends Message<StoreDocumentOverwriteRequest> {
+  /**
+   * Required. The canonical version string matching the Change dependencies.
+   *
+   * @generated from field: string expected_version = 1;
+   */
+  expectedVersion = "";
+
+  /**
+   * Required. Inline signed Change followed by its Ref; no placement override.
+   *
+   * @generated from field: repeated com.seed.daemon.v1alpha.Blob blobs = 2;
+   */
+  blobs: Blob[] = [];
+
+  constructor(data?: PartialMessage<StoreDocumentOverwriteRequest>) {
+    super();
+    proto3.util.initPartial(data, this);
+  }
+
+  static readonly runtime: typeof proto3 = proto3;
+  static readonly typeName = "com.seed.daemon.v1alpha.StoreDocumentOverwriteRequest";
+  static readonly fields: FieldList = proto3.util.newFieldList(() => [
+    { no: 1, name: "expected_version", kind: "scalar", T: 9 /* ScalarType.STRING */ },
+    { no: 2, name: "blobs", kind: "message", T: Blob, repeated: true },
+  ]);
+
+  static fromBinary(bytes: Uint8Array, options?: Partial<BinaryReadOptions>): StoreDocumentOverwriteRequest {
+    return new StoreDocumentOverwriteRequest().fromBinary(bytes, options);
+  }
+
+  static fromJson(jsonValue: JsonValue, options?: Partial<JsonReadOptions>): StoreDocumentOverwriteRequest {
+    return new StoreDocumentOverwriteRequest().fromJson(jsonValue, options);
+  }
+
+  static fromJsonString(jsonString: string, options?: Partial<JsonReadOptions>): StoreDocumentOverwriteRequest {
+    return new StoreDocumentOverwriteRequest().fromJsonString(jsonString, options);
+  }
+
+  static equals(a: StoreDocumentOverwriteRequest | PlainMessage<StoreDocumentOverwriteRequest> | undefined, b: StoreDocumentOverwriteRequest | PlainMessage<StoreDocumentOverwriteRequest> | undefined): boolean {
+    return proto3.util.equals(StoreDocumentOverwriteRequest, a, b);
+  }
+}
+
+/**
  * Response after storing blobs.
  *
  * @generated from message com.seed.daemon.v1alpha.StoreBlobsResponse

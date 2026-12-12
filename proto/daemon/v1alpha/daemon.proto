@@ -95,6 +95,10 @@ service Daemon {
   // indexed Ref succeeds without writing anything. Never fall back to StoreBlobs.
   rpc StoreNewDocument(StoreBlobsRequest) returns (StoreBlobsResponse);
 
+  // Publishes a signed Change and child Ref only if its signed dependencies
+  // match the current version on this daemon. Exact indexed replay is a no-op.
+  rpc StoreDocumentOverwrite(StoreDocumentOverwriteRequest) returns (StoreBlobsResponse);
+
   // Sign arbitrary data with an existing signing key.
   rpc SignData(SignDataRequest) returns (SignDataResponse);
 
@@ -373,6 +377,15 @@ message StoreBlobsRequest {
   // them only to readers of the area. A claim that names another area fails
   // the whole request.
   string area = 3;
+}
+
+// Request to replace a document at the version shown in the import preview.
+message StoreDocumentOverwriteRequest {
+  // Required. The canonical version string matching the Change dependencies.
+  string expected_version = 1;
+
+  // Required. Inline signed Change followed by its Ref; no placement override.
+  repeated Blob blobs = 2;
 }
 
 // Response after storing blobs.

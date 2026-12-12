@@ -847,6 +847,10 @@ type fakeBlobIndex struct {
 	placeCalls  int
 }
 
+func (f *fakeBlobIndex) PutDocumentOverwrite(context.Context, blob.Version, []blocks.Block) error {
+	panic("unexpected PutDocumentOverwrite")
+}
+
 func (f *fakeBlobIndex) PutNewDocument(ctx context.Context, blks []blocks.Block) error {
 	return f.Place(ctx, blob.Send{}, blks)
 }

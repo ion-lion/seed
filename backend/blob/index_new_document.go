@@ -2,6 +2,7 @@ package blob
 
 import (
 	"context"
+
 	"seed/backend/util/dqb"
 	"seed/backend/util/sqlite"
 	"seed/backend/util/sqlite/sqlitex"
@@ -59,6 +60,13 @@ func blockType(b blocks.Block) Type {
 	return routeBlob(multicodec.Code(b.Cid().Type()), b.RawData())
 }
 
+// documentWriteClaim guards a bounded signed pair before and after indexing,
+// on the same write transaction that places it. Replay skips all writes.
+type documentWriteClaim interface {
+	beforeWrite(*sqlite.Conn) (replay bool, err error)
+	afterWrite(*sqlite.Conn) error
+}
+
 type newDocumentClaim struct {
 	iri IRI
 	ref cid.Cid
@@ -82,4 +90,36 @@ func (c *newDocumentClaim) state(conn *sqlite.Conn) (occupied, exact bool, err e
 		return nil
 	}, string(c.iri), []byte(c.ref.Hash()), c.ref.Type())
 	return occupied, exact, err
+}
+
+func (c *newDocumentClaim) beforeWrite(conn *sqlite.Conn) (bool, error) {
+	occupied, exact, err := c.state(conn)
+	if err != nil || exact {
+		return exact, err
+	}
+
+	if occupied {
+		return false, status.Error(codes.AlreadyExists, "document address is already occupied")
+	}
+
+	return false, nil
+}
+
+func (c *newDocumentClaim) afterWrite(conn *sqlite.Conn) error {
+	occupied, exact, err := c.state(conn)
+	if err != nil {
+		return err
+	}
+
+	// The indexer may stash an unauthorized Ref without returning an error.
+	if !exact {
+		return status.Error(codes.FailedPrecondition, "signed document Ref was not indexed")
+	}
+
+	// The incoming Change might also have unstashed a competing Ref.
+	if occupied {
+		return status.Error(codes.AlreadyExists, "document address is already occupied")
+	}
+
+	return nil
 }

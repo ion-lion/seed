@@ -3,7 +3,7 @@ import {HMPublishBlobsInput, HMPublishBlobsRequest} from '@seed-hypermedia/clien
 import {areaOfBlobs} from '@seed-hypermedia/client/areas'
 import type {GRPCClient} from './grpc-client'
 import {Code, ConnectError} from '@connectrpc/connect'
-import type {HMPublishNewDocumentRequest} from '@seed-hypermedia/client/hm-types'
+import type {HMPublishDocumentOverwriteRequest, HMPublishNewDocumentRequest} from '@seed-hypermedia/client/hm-types'
 
 function normalizeBytes(data: Uint8Array): Uint8Array<ArrayBuffer> {
   const normalized = new Uint8Array(data.byteLength)
@@ -43,6 +43,23 @@ export const PublishNewDocument: HMRequestImplementation<HMPublishNewDocumentReq
       throw new ConnectError('StoreNewDocument RPC is unavailable', Code.Unimplemented)
     }
     const result = await grpcClient.daemon.storeNewDocument({
+      blobs: input.blobs.map((b) => ({
+        cid: b.cid || '',
+        data: normalizeBytes(b.data),
+      })),
+    })
+    return {cids: result.cids}
+  },
+}
+
+/** Version-checked ingress. A missing RPC must never turn into an unconditional edit. */
+export const PublishDocumentOverwrite: HMRequestImplementation<HMPublishDocumentOverwriteRequest> = {
+  async getData(grpcClient, input) {
+    if (typeof grpcClient.daemon.storeDocumentOverwrite !== 'function') {
+      throw new ConnectError('StoreDocumentOverwrite RPC is unavailable', Code.Unimplemented)
+    }
+    const result = await grpcClient.daemon.storeDocumentOverwrite({
+      expectedVersion: input.expectedVersion,
       blobs: input.blobs.map((b) => ({
         cid: b.cid || '',
         data: normalizeBytes(b.data),

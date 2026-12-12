@@ -45,6 +45,7 @@ const (
 	Daemon_DeleteAllKeys_FullMethodName              = "/com.seed.daemon.v1alpha.Daemon/DeleteAllKeys"
 	Daemon_StoreBlobs_FullMethodName                 = "/com.seed.daemon.v1alpha.Daemon/StoreBlobs"
 	Daemon_StoreNewDocument_FullMethodName           = "/com.seed.daemon.v1alpha.Daemon/StoreNewDocument"
+	Daemon_StoreDocumentOverwrite_FullMethodName     = "/com.seed.daemon.v1alpha.Daemon/StoreDocumentOverwrite"
 	Daemon_SignData_FullMethodName                   = "/com.seed.daemon.v1alpha.Daemon/SignData"
 	Daemon_GetDomain_FullMethodName                  = "/com.seed.daemon.v1alpha.Daemon/GetDomain"
 	Daemon_ListDomains_FullMethodName                = "/com.seed.daemon.v1alpha.Daemon/ListDomains"
@@ -120,6 +121,9 @@ type DaemonClient interface {
 	// Ref already occupies that address on this daemon. Replaying the exact
 	// indexed Ref succeeds without writing anything. Never fall back to StoreBlobs.
 	StoreNewDocument(ctx context.Context, in *StoreBlobsRequest, opts ...grpc.CallOption) (*StoreBlobsResponse, error)
+	// Publishes a signed Change and child Ref only if its signed dependencies
+	// match the current version on this daemon. Exact indexed replay is a no-op.
+	StoreDocumentOverwrite(ctx context.Context, in *StoreDocumentOverwriteRequest, opts ...grpc.CallOption) (*StoreBlobsResponse, error)
 	// Sign arbitrary data with an existing signing key.
 	SignData(ctx context.Context, in *SignDataRequest, opts ...grpc.CallOption) (*SignDataResponse, error)
 	// Gets cached information about a domain.
@@ -392,6 +396,16 @@ func (c *daemonClient) StoreNewDocument(ctx context.Context, in *StoreBlobsReque
 	return out, nil
 }
 
+func (c *daemonClient) StoreDocumentOverwrite(ctx context.Context, in *StoreDocumentOverwriteRequest, opts ...grpc.CallOption) (*StoreBlobsResponse, error) {
+	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
+	out := new(StoreBlobsResponse)
+	err := c.cc.Invoke(ctx, Daemon_StoreDocumentOverwrite_FullMethodName, in, out, cOpts...)
+	if err != nil {
+		return nil, err
+	}
+	return out, nil
+}
+
 func (c *daemonClient) SignData(ctx context.Context, in *SignDataRequest, opts ...grpc.CallOption) (*SignDataResponse, error) {
 	cOpts := append([]grpc.CallOption{grpc.StaticMethod()}, opts...)
 	out := new(SignDataResponse)
@@ -519,6 +533,9 @@ type DaemonServer interface {
 	// Ref already occupies that address on this daemon. Replaying the exact
 	// indexed Ref succeeds without writing anything. Never fall back to StoreBlobs.
 	StoreNewDocument(context.Context, *StoreBlobsRequest) (*StoreBlobsResponse, error)
+	// Publishes a signed Change and child Ref only if its signed dependencies
+	// match the current version on this daemon. Exact indexed replay is a no-op.
+	StoreDocumentOverwrite(context.Context, *StoreDocumentOverwriteRequest) (*StoreBlobsResponse, error)
 	// Sign arbitrary data with an existing signing key.
 	SignData(context.Context, *SignDataRequest) (*SignDataResponse, error)
 	// Gets cached information about a domain.
@@ -614,6 +631,9 @@ func (UnimplementedDaemonServer) StoreBlobs(context.Context, *StoreBlobsRequest)
 }
 func (UnimplementedDaemonServer) StoreNewDocument(context.Context, *StoreBlobsRequest) (*StoreBlobsResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method StoreNewDocument not implemented")
+}
+func (UnimplementedDaemonServer) StoreDocumentOverwrite(context.Context, *StoreDocumentOverwriteRequest) (*StoreBlobsResponse, error) {
+	return nil, status.Errorf(codes.Unimplemented, "method StoreDocumentOverwrite not implemented")
 }
 func (UnimplementedDaemonServer) SignData(context.Context, *SignDataRequest) (*SignDataResponse, error) {
 	return nil, status.Errorf(codes.Unimplemented, "method SignData not implemented")
@@ -1103,6 +1123,24 @@ func _Daemon_StoreNewDocument_Handler(srv interface{}, ctx context.Context, dec 
 	return interceptor(ctx, in, info, handler)
 }
 
+func _Daemon_StoreDocumentOverwrite_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
+	in := new(StoreDocumentOverwriteRequest)
+	if err := dec(in); err != nil {
+		return nil, err
+	}
+	if interceptor == nil {
+		return srv.(DaemonServer).StoreDocumentOverwrite(ctx, in)
+	}
+	info := &grpc.UnaryServerInfo{
+		Server:     srv,
+		FullMethod: Daemon_StoreDocumentOverwrite_FullMethodName,
+	}
+	handler := func(ctx context.Context, req interface{}) (interface{}, error) {
+		return srv.(DaemonServer).StoreDocumentOverwrite(ctx, req.(*StoreDocumentOverwriteRequest))
+	}
+	return interceptor(ctx, in, info, handler)
+}
+
 func _Daemon_SignData_Handler(srv interface{}, ctx context.Context, dec func(interface{}) error, interceptor grpc.UnaryServerInterceptor) (interface{}, error) {
 	in := new(SignDataRequest)
 	if err := dec(in); err != nil {
@@ -1317,6 +1355,10 @@ var Daemon_ServiceDesc = grpc.ServiceDesc{
 		{
 			MethodName: "StoreNewDocument",
 			Handler:    _Daemon_StoreNewDocument_Handler,
+		},
+		{
+			MethodName: "StoreDocumentOverwrite",
+			Handler:    _Daemon_StoreDocumentOverwrite_Handler,
 		},
 		{
 			MethodName: "SignData",
