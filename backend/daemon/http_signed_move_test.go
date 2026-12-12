@@ -31,10 +31,10 @@ func TestHTTPSignedMove(t *testing.T) {
 	key := coretest.NewTester("alice").Account
 	space := key.Principal()
 
-	publish := func(path string) *documents.Document {
+	publish := func(path string, visibility documents.ResourceVisibility) *documents.Document {
 		t.Helper()
 		doc, err := createTestDocumentChange(ctx, t, app, &apitest.DocumentChangeRequest{
-			Account: space.String(), Path: path, SigningKeyName: "main",
+			Account: space.String(), Path: path, SigningKeyName: "main", Visibility: visibility,
 			Changes: []*documents.DocumentChange{
 				{Op: &documents.DocumentChange_MoveBlock_{MoveBlock: &documents.DocumentChange_MoveBlock{BlockId: "a"}}},
 				{Op: &documents.DocumentChange_ReplaceBlock{ReplaceBlock: &documents.Block{Id: "a", Type: "paragraph", Text: path}}},
@@ -43,10 +43,14 @@ func TestHTTPSignedMove(t *testing.T) {
 		require.NoError(t, err)
 		return doc
 	}
-	publish("/dest")
-	root := publish("/source")
-	child := publish("/source/child")
-	occupied := publish("/dest/occupied/extra")
+	defaultVisibility := documents.ResourceVisibility_RESOURCE_VISIBILITY_DEFAULT
+	publicVisibility := documents.ResourceVisibility_RESOURCE_VISIBILITY_PUBLIC
+	publish("/dest", defaultVisibility)
+	root := publish("/source", publicVisibility)
+	child := publish("/source/child", publicVisibility)
+	occupied := publish("/dest/occupied/extra", defaultVisibility)
+	require.Equal(t, publicVisibility, root.Visibility)
+	require.Equal(t, publicVisibility, child.Visibility)
 
 	audience, err := core.PrincipalFromPeerID(app.Net.AddrInfo().ID)
 	require.NoError(t, err)
@@ -76,9 +80,9 @@ func TestHTTPSignedMove(t *testing.T) {
 			require.NoError(t, err)
 			gen := item.doc.GetGenerationInfo().GetGeneration()
 			at := time.Now().Add(time.Second).Round(blob.ClockPrecision)
-			live, err := blob.NewRef(key, gen, genesis, space, to+item.suffix, heads, at, blob.VisibilityDefault)
+			live, err := blob.NewRef(key, gen, genesis, space, to+item.suffix, heads, at, blob.VisibilityPublic)
 			require.NoError(t, err)
-			redirect, err := blob.NewRefRedirect(key, gen+1, genesis, space, "/source"+item.suffix, blob.RedirectTarget{Space: space, Path: to + item.suffix}, at)
+			redirect, err := blob.NewRefRedirectWithVisibility(key, gen+1, genesis, space, "/source"+item.suffix, blob.RedirectTarget{Space: space, Path: to + item.suffix}, at, blob.VisibilityPublic)
 			require.NoError(t, err)
 			payload.Entries = append(payload.Entries, blob.SignedMoveEntry{Live: live.Data, Redirect: redirect.Data})
 			cids = append(cids, live.CID, redirect.CID)
@@ -121,6 +125,7 @@ func TestHTTPSignedMove(t *testing.T) {
 		require.NoError(t, err)
 		require.Equal(t, original.Version, doc.Version)
 		require.Equal(t, original.Genesis, doc.Genesis)
+		require.Equal(t, original.Visibility, doc.Visibility)
 	}
 	assertBlobs := func(cids []cid.Cid, want bool) {
 		t.Helper()
